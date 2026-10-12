@@ -1,0 +1,11 @@
+Blocks:
+  GRAVEL:
+    replace-block: COBBLESTONE # после добычи появится кобла
+    regen-delay: 10 # кд кобла -> гравий в секундах
+    #tool-required: all # добыть можно чем угодно
+    natural-break: false # офаю дефолтный дроп из гравия
+    drop-item:
+      material: FLINT # дропается кремний
+      amount: 1 # количество (удача бафает)
+      drop-naturally: false
+

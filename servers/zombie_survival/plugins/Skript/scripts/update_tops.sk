@@ -1,0 +1,4 @@
+every 15 minutes:
+    execute console command "/ajlb updatealloffline statistic_player_kills"
+    execute console command "/ajlb updatealloffline statistic_hours_played"
+    execute console command "/ajlb updatealloffline statistic_mine_block:gravel"

@@ -1,0 +1,3 @@
+on break of gravel:
+    if player is in region "pvp_arena":
+        uncancel event

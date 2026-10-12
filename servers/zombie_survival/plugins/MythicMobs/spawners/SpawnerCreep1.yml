@@ -1,0 +1,26 @@
+SpawnerCreep1:
+  MobName: City_Skeleton
+  World: world
+  X: -10
+  Y: 51
+  Z: 261
+  Yaw: 0.0
+  Pitch: 0.0
+  Radius: 0.0
+  RadiusY: 0.0
+  UseTimer: true
+  MaxMobs: '6'
+  MobLevel: '1'
+  MobsPerSpawn: 1
+  Cooldown: 10
+  Warmup: 30
+  ActivationRange: 32.0
+  ScalingRange: 25.0
+  LeashRange: 40.0
+  HealOnLeash: false
+  ResetThreatOnLeash: false
+  Breakable: false
+  CheckForPlayers: true
+  ShowFlames: false
+  Conditions: []
+  SpawnConditions: []

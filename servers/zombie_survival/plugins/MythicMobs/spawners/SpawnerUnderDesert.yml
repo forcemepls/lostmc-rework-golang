@@ -1,0 +1,27 @@
+SpawnerUnderDesert:
+  MobName: Desert_Wither
+  World: world
+  X: -129
+  Y: 34
+  Z: 202
+  Yaw: 0.0
+  Pitch: 0.0
+  Radius: 0.0
+  RadiusY: 0.0
+  UseTimer: true
+  MaxMobs: '1'
+  MobLevel: '1'
+  MobsPerSpawn: 1
+  Cooldown: 1
+  Warmup: 3600
+  ActivationRange: 32.0
+  ScalingRange: 25.0
+  LeashRange: 15.0
+  HealOnLeash: true
+  ResetThreatOnLeash: false
+  Breakable: false
+  CheckForPlayers: true
+  ShowFlames: false
+  Conditions: []
+  SpawnConditions: []
+  WarmupTimer: 4

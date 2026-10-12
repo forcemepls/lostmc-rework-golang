@@ -1,0 +1,37 @@
+# Item required to use a warp sign (none to disable)
+# use-item: ENDER_PEARL
+use-item: HEART_OF_THE_SEA
+
+# Number of items consumed by using a warp sign
+use-cost: 0
+
+# Time in seconds before teleporting
+teleport-cooldown: 0
+
+# Cost of teleporting (0 to disable)
+teleport-cost: 0
+
+# Sound played when teleporting
+teleport-sound: ENTITY_ENDERMAN_TELEPORT
+
+# Effect displayed when teleporting
+teleport-effect: ENDER_SIGNAL
+
+# Custom messages
+messages:
+  create_permission: "&cУ вас нет разрешения на создание таблички-телепорта"
+  no_warp_name: "&cИмя варпа не задано!\nУкажите его на второй строчке таблички."
+  warp_created: "&aТабличка-телепорт успешно размещена."
+  warp_name_taken: "&cВарп цель с таким названием уже существует!"
+  warp_destroyed: "&aВарп уничтожен."
+  target_sign_created: "&aЦель телепортации успешно размещена."
+  destroy_permission: "&cУ вас недостаточно прав для уничтожения таблички-телепорта!"
+  invalid_item: "&cВы должны использовать токен перемещения для этого!"
+  not_enough_item: "&cYou need {use-cost} {use-item} for this warp!"
+  warp_not_found: "&cУказанного варпа не существует!"
+  use_permission: "&cУ вас нет разрешения на создание таблички-телепорта!"
+  teleport: "&eТелепортация в {warp-name} через {time} секунд..."
+  teleport-success: "&aУспешная телепортация в {warp-name}."
+  teleport-cancelled: "&cТелепортация отменена."
+  notify-cost: "&aС вас была снята валюта в количестве {cost} для телепортации."
+  not_permission: "&cУ вас нет разрешения!"

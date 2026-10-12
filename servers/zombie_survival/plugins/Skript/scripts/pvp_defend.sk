@@ -1,0 +1,18 @@
+import:
+    org.bukkit.event.player.PlayerTeleportEvent$TeleportCause
+
+on teleport:
+    set {_cause} to event.getCause()
+    if "%{_cause}%" = "PLUGIN":
+        set {pvp.protect.%player%} to true
+        #send "&aУ вас 5 секунд защиты от PvP!" to player
+        wait 5 seconds
+        delete {pvp.protect.%player%}
+        #send "&cВаша защита от PvP закончилась!" to player
+
+on damage of player:
+    attacker is a player
+    victim is a player
+    if {pvp.protect.%victim%} is set:
+        cancel event
+        send "&cУ этого игрока активна защита от PvP!" to attacker

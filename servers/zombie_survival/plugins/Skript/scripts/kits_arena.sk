@@ -1,0 +1,4 @@
+on command "kits":
+    if player is in region "pvp_arena":
+        cancel event
+        send action bar "&cТы не можешь использовать /kits на арене!" to player

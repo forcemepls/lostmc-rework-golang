@@ -1,0 +1,48 @@
+# BlockRegen
+#
+# Developer(s): Aurorion, Wertik1206
+# Version: 3.24.1
+
+Regions:
+  gravel_desert_2:
+    All: true
+    Presets: []
+    Priority: 1
+    Min: world;-154.0;50.0;150.0
+    Max: world;-141.0;50.0;164.0
+  gravel_reddesert_2:
+    All: true
+    Presets: []
+    Priority: 1
+    Min: world;0.0;49.0;8.0
+    Max: world;12.0;49.0;21.0
+  gravel_creep_1:
+    All: true
+    Presets: []
+    Priority: 1
+    Min: world;26.0;49.0;263.0
+    Max: world;34.0;49.0;276.0
+  gravel_reddesert_3:
+    All: true
+    Presets: []
+    Priority: 1
+    Min: world;-30.0;49.0;156.0
+    Max: world;-17.0;49.0;168.0
+  gravel_desert_1:
+    All: true
+    Presets: []
+    Priority: 1
+    Min: world;-107.0;49.0;154.0
+    Max: world;-95.0;49.0;164.0
+  gravel_reddesert_1:
+    All: true
+    Presets: []
+    Priority: 1
+    Min: world;-230.0;49.0;77.0
+    Max: world;-215.0;49.0;92.0
+  gravel_desert_3:
+    All: true
+    Presets: []
+    Priority: 1
+    Min: world;-125.0;49.0;273.0
+    Max: world;-112.0;49.0;284.0

@@ -1,0 +1,77 @@
+/* style.css */
+.tab-active {
+    -fx-fill: #000000;
+}
+
+.tab-inactive {
+    -fx-fill: #999;
+}
+
+.button {
+    -fx-background-color: #8B4513;
+    -fx-text-fill: white;
+    -fx-font-family: 'Minecraft Rus Regular';
+    -fx-font-size: 18px;       /* Размер текста */
+    -fx-pref-width: 265px;     /* Ширина кнопки */
+    -fx-pref-height: 50px;     /* Высота кнопки */
+    -fx-padding: 10px;         /* Внутренние отступы */
+    -fx-background-radius: 5;
+}
+
+.text-field, .password-field {
+    -fx-font-family: 'Minecraft Rus Regular';
+    -fx-background-radius: 5;
+    -fx-font-size: 18px;       /* Размер текста */
+    -fx-pref-width: 325px;     /* Ширина поля */
+    -fx-pref-height: 50px;     /* Высота поля */
+    -fx-padding: 5px 10px;     /* Внутренние отступы (верт гориз) */
+    -fx-focus-color: OrangeRed;
+}
+
+.check-box {
+    -fx-font-family: 'Minecraft Rus Regular';
+    -fx-text-fill: #000000;
+    -fx-font-size: 18px;
+    -fx-focus-color: OrangeRed;
+}
+
+.check-box .box {
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+    -fx-pref-width: 20px;
+    -fx-pref-height: 20px;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: #8B4513;
+}
+
+#closeButton:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.8), 10, 0, 0, 0);
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+/* Для кнопки сворачивания */
+#minimizeButton:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.8), 10, 0, 0, 0);
+    -fx-scale-x: 1.1;
+    -fx-scale-y: 1.1;
+}
+
+/* Новый стиль для панели с градиентом */
+.gradient-linen-pane {
+    -fx-background-color: linear-gradient(to bottom right, #F5F5DC, #E8D8B5, #D2B48C);
+    /* -fx-background-color: linear-gradient(to bottom right, #F5F5F5, #E0E0E0, #C8E6C9); */
+     /* -fx-background-color: linear-gradient(to bottom right, #C8E6C9, #E0E0E0, #C8E6C9); */
+    -fx-background-radius: 20px; /* Закругленные углы */
+    -fx-border-radius: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.05), 12, 0, 0, 3);
+}
+
+.error-text {
+    -fx-fill: red;
+    -fx-font-family: 'Minecraft Rus Regular';
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}

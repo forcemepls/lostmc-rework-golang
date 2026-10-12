@@ -1,0 +1,1 @@
+java -Xms2048M -Xmx4096M -Dfile.encoding-UTF-8 -jar paper-1.12.2-1620.jar nogui

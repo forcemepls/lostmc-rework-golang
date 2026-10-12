@@ -1,0 +1,79 @@
+# # # # # # # # # # # # # # # # # # # # # #
+#   EnderContainers english locale        #
+#   Version: 2.2.2                        #
+#   An enderchests plugin by Utarwyn      #
+# # # # # # # # # # # # # # # # # # # # # #
+
+##                 ##
+#  Commands locale  #
+##                 ##
+commands:
+
+  backups:
+    created: '&aBackup &b%backup%&a has been created.'
+    creation_starting: 'Starting backup creation in the background...'
+    exists: 'Backup &6%backup% &calready exists. Please choose another name.'
+    info: '&6%command% &7to have more info about a backup.'
+    loaded: '&aHooray! Backup &b%backup%&a has been loaded!'
+    loading_starting: 'Starting backup loading in the background...'
+    removed: '&aBackup &b%backup%&a has been removed with all its data.'
+    unknown: 'Backup &6%backup%&c not found.'
+    zero: '&cNo backup found. Create your first backup now!'
+
+    label_name: 'Имя'
+    label_date: 'Дата создания'
+    label_by: 'Создан: '
+    label_loadcmd: '&8To apply this backup'
+    label_rmcmd: '&8To remove this backup'
+
+  config_reloaded: 'Конфигурация перезагружена!'
+  no_update: 'There is no update at this time. Retry later.'
+
+
+##              ##
+#  Menus locale  #
+##              ##
+menus:
+
+  main_title: 'Приватный сундук %player%'
+  chest_title: 'Приватный сундук %num% %player%'
+  pane_title: 'Приватный сундук %num% %counter%'
+
+  chest_empty: '&2Этот приватный сундук пуст!'
+  chest_full: '&cИнвентарь полный'
+  chest_locked: '&8&o>> Приватный сундук недоступен!'
+
+  previous_page: '&c≪ Прошлая страница'
+  next_page: '&cСледующая страница ≫'
+
+
+##               ##
+#  Errors locale  #
+##               ##
+errors:
+
+  noperm_open_chest: 'Вы не можете открыть этот приватный сундук!'
+  noperm_console: 'Вы должны быть игроком, чтобы сделать это!'
+  noperm_player: 'У Вас нет разрешения, чтобы сделать это!'
+  plugin_world_disabled: 'Плагин отключен в этом мире.'
+  cmd_invalid_parameter: 'Параметр &6%param% &cнедействителен.'
+  cmd_wrong_argument_count: 'Wrong argument count. &6/ecp help &cto show the plugin''s help!'
+
+
+##                     ##
+#  Dependencies locale  #
+##                     ##
+dependencies:
+
+  # Factions plugin
+  access_denied_factions: 'You can''t use the enderchest in %faction%''s territory!'
+  # PlotSquared Plugin
+  access_denied_plotsq: 'You can''t use the enderchest in this plot!'
+
+
+##                      ##
+#  Miscellaneous locale  #
+##                      ##
+miscellaneous:
+
+  chest_nametag: '&6&l%enderchests%/%maxenderchests%&r&e enderchest%plural% available'

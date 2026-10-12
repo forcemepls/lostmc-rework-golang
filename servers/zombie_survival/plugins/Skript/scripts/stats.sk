@@ -1,0 +1,17 @@
+command /stats:
+    trigger:
+        send " "
+        send "&2▼▼▼ Ваша статистика ▼▼▼"
+        send "§aУбийств:§l %placeholder "statistic_player_kills" from player%"
+
+        set {_zombie_kills} to (placeholder "statistic_kill_entity:zombie" from player) parsed as number
+        set {_skeleton_kills} to (placeholder "statistic_kill_entity:skeleton" from player) parsed as number
+        set {_spider_kills} to (placeholder "statistic_kill_entity:spider" from player) parsed as number
+        
+        set {_monster_kills} to {_zombie_kills} + {_skeleton_kills} + {_spider_kills}
+        send "§aУбийств зомби:§l %placeholder "statistic_kill_entity:zombie" from player%"
+        send "§aУбийств скелетов:§l %placeholder "statistic_kill_entity:skeleton" from player%"
+        send "§aУбийств пауков:§l %placeholder "statistic_kill_entity:spider" from player%"
+        send "§aУбийств монстров:§l %{_monster_kills}%"
+        send "§aВыкопано гравия:§l %placeholder "statistic_mine_block:gravel" from player%"
+        send " "

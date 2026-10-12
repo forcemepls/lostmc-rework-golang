@@ -1,0 +1,44 @@
+setup-menu:
+  title: "&8         Выберите спавнер"
+  size: 36
+
+  filler-item: []
+
+  spawner-item:
+    type: BEACON
+    name: "&6&l> %spawner_name%"
+    lore:
+      - "&8- спавнер"
+      - "&f"
+      - " &eℹ &fТип: &7%type%"
+      - "&f"
+      - " &8• &fТип моба: &7%mob_type%"
+      - " &8• &fМаксимальное число мобов: &7%max_mobs%"
+      - " &8• &fСкорость спавна: &7%spawn_rate%"
+      - "&f"
+      - "&6- ЛКМ для выбора"
+
+  next-button:
+    name: "&eСледующая страница"
+    material: "ARROW"
+    slot: [33]
+
+  previous-button:
+    name: "&eПредыдущая страница"
+    material: "ARROW"
+    slot: [29]
+
+  close-button:
+    material: "MANGROVE_DOOR"
+    name: "&cЗакрыть меню"
+    lore: []
+    slot: [31]
+
+  decorative-items:
+    item1:
+      material: "BLACK_STAINED_GLASS_PANE"
+      name: "&f"
+      lore: []
+      slot: [27,28,30,32,34,35]
+
+version: 2

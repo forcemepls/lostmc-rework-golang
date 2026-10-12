@@ -1,0 +1,20 @@
+# Сохраняем факт выхода с арены
+on quit:
+    if player is in region "pvp_arena":
+        set {arena.quit.%player%} to true
+        send "&cТы покинул игру на арене и потерял всё снаряжение!" to player
+        kill player
+
+# Применяем наказание после перезахода игрока
+on join:
+    if {arena.quit.%player%} is set:
+        delete {arena.quit.%player%}
+        send "&cТы вышел с арены во время боя и был наказан!" to player
+        kill player
+
+# Наказание при остановке или перезагрузке сервера
+on skript stop:
+    loop all players:
+        if loop-player is in region "pvp_arena":
+            send "&cСервер остановлен, ты находился на арене и был наказан!" to loop-player
+            kill loop-player

@@ -1,0 +1,26 @@
+SpawnerDesert12:
+  MobName: City_Zombie
+  World: world
+  X: -88
+  Y: 50
+  Z: 192
+  Yaw: 0.0
+  Pitch: 0.0
+  Radius: 0.0
+  RadiusY: 0.0
+  UseTimer: true
+  MaxMobs: '10'
+  MobLevel: '1'
+  MobsPerSpawn: 1
+  Cooldown: 10
+  Warmup: 30
+  ActivationRange: 32.0
+  ScalingRange: 25.0
+  LeashRange: 60.0
+  HealOnLeash: false
+  ResetThreatOnLeash: false
+  Breakable: false
+  CheckForPlayers: true
+  ShowFlames: false
+  Conditions: []
+  SpawnConditions: []

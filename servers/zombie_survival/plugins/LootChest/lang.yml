@@ -1,0 +1,121 @@
+noPermission: '&6[&bLootChest&6] &cYou don''t have permission [Permission]'
+notAChest: '&cyou''re not looking a chest'
+editedProtectionTime: '&aYou edited the protection time of chest [Chest]'
+CantBreakBlockBecauseProtected: '&cYou have to wait [Time] seconds to loot that chest!'
+chestIsEmpy: '&cThat chest is empty'
+chestDeleted: '&aThe chest [Chest] &awas deleted'
+chestSuccefulySaved: '&aThe chest [Chest] was succefuly created!'
+chestDoesntExist: '&cThe chest [Chest] &cdoesn''t exist!'
+chestAlreadyExist: '&cThe chest [Chest] &calready exists!'
+succesfulyRespawnedChest: '&aThe chest [Chest] &awas respawned!'
+AllChestsReloaded: '&aAll chests were respawned!'
+AllChestsReloadedInWorld: '&aAll chests were respawned in world [World]!'
+editedParticle: '&aEdited particle of chest &b[Chest]!'
+hologram_edited: '&aEdited hologram of chest &b[Chest]!'
+PluginReloaded: '&aConfig file, lang, and chest data were reloaded'
+ListCommand: '&aList of all chests: [List]'
+copiedChest: '&6You copied the chest &b[Chest1] &6into the chest &b[Chest2]'
+changedPosition: '&6You set the location of chest &b[Chest] &6to your location'
+settime: '&6You successfully set the time of the chest &b[Chest]'
+PlayerIsNotOnline: '&cThe player [Player] is not online'
+givefrom: '&aYou were given the &b[Chest] &achest by &b[Player]'
+giveto: '&aYou gave the chest &b[Chest] &ato player &b[Player]'
+chestRadiusSet: '&aYou set a spawn radius for chest &b[Chest]&a.\n&aFrom now, it will
+  spawn at this radius around the place where the chest was created, or around a random
+  player if you set "use_players_locations_for_randomspawn" to true.'
+teleportedToChest: '&aYou were teleported to chest &b[Chest]'
+enabledFallEffect: '&aYou enabled fall effect for chest &b[Chest]'
+disabledFallEffect: '&cYou disabled fall effect for chest &b[Chest]'
+playerTookChest: '&6Внимание! &b[Player] &6забрал лут из &bайрдропа! &6У вас есть
+  шанс отобрать его!'
+notAnInteger: '&c[Number] is not an integer!'
+disabledChestRadius: '&cYou disabled random spawn for chest [Chest]'
+commandGetName: '&6Your''e looking the chest &b[Chest]'
+editedChestType: '&aEdited type of chest &b[Chest]'
+CantOpenLootchestBecauseMonster: '&cYou can''t open this chest while there is [Number]
+  monsters nearby'
+blockIsAlreadyLootchest: '&cThis block is already a LootChest!'
+editedMaxFilledSlots: '&aYou edited the max filled slots of chest &b[Chest]'
+worldDoesntExist: '&cThe world [World] doesn''t exist!'
+AllChestsDespawned: '&aAll chests were despawned!'
+AllChestsDespawnedInWorld: '&aAll chests were respawned in world [World]!'
+NotEnoughPlayers: '&cThe server needs at least [Number] players to spawn chests'
+ChestDespawned: '&aChest &b[Chest] &asuccesfuly despacned!'
+NoChestAtLocation: '&cThe specified lootchest was already destroyed.'
+locate_command:
+  main_message: '&6Location of loot chests:'
+  chest_list: '- &b[Chest]&6: [x], [y], [z] in world [world]'
+
+# everything about menus
+Menu:
+  particles:
+    name: '&1Choose a chest particle!'
+    page: '&2---> Page &b[Number]'
+  copy:
+    name: '&1Choose a chest to copy it'
+    page: '&2---> Page &b[Number]'
+  main:
+    respawnTime: '&1Edit Respawn Time'
+    content: '&1Edit Chest Contents'
+    chances: '&1Edit Item Chances'
+    name: '&1Main editing menu'
+    particles: '&1Particle Selection'
+    copychest: '&1Copy Chest'
+    type: '&1Select Chest Item'
+    disable_fall: '&aFall effect is enabled. Click to &cDISABLE &ait'
+    disable_respawn_natural: '&aNatural-respawn message is enabled. Click to &cDISABLE
+      &ait'
+    disable_respawn_cmd: '&aCommand-respawn message is enabled. Click to &cDISABLE
+      &ait'
+    disable_take_message: '&aMessage on chest take is enabled. Click to &cDISABLE
+      &ait'
+    enable_fall: '&cFall effect is disabled. Click to &aENABLE &cit'
+    enable_respawn_natural: '&cNatural-respawn message is disabled. Click to &aENABLE
+      &cit'
+    enable_respawn_cmd: '&cCommand-respawn message is disabled. Click to &aENABLE
+      &cit'
+    enable_take_message: '&cMessage on chest take is disabled. Click to &aENABLE &cit'
+  chances:
+    name: '&1Item chances of chest [Chest]'
+    lore: '&aLeft click: +1||&aright: -1||&ashift+right: -10||&ashift+left: +10||&amiddle:
+      -50'
+  items:
+    name: '&1Items in chest [Chest]'
+  time:
+    infinite: '&6Deactivates the respawn time'
+    name: '&1Respawn Time'
+    minutes: '&aMinutes'
+    hours: '&aHours'
+    days: '&aDays'
+    notInfinite: '&6Reactivate respawn time'
+  type:
+    name: '&1Select Chest Item'
+help:
+- '&a -- Help for LootChest plugin --'
+- '&a(developped by Black_Eyes, idea of Ender_Griefeur99)'
+- '&a/lc copy <source> <dest> &b: copy a chest into another'
+- '&a/lc create <name> &b: Creates a chest and opens creating menu'
+- '&a/lc edit <name> &b: Open editing menu'
+- '&a/lc give <name> <player>&b: gives the chest <name> to player <player>'
+- '&a/lc getname &b: get the name of the targeted LootChest'
+- '&a/lc help &b: Guess it'
+- '&a/lc despawn <name> &b: despawn a chest'
+- '&a/lc despawnall [world] &b: despawns all chests, optionally in a specific world'
+- '&a/lc list &b: list all chests'
+- '&a/lc locate &b: gives locations of all chests that haves natural respawn message
+  enabled'
+- '&a/lc maxfilledslots <name> <number> &b: set the max filled slots of a chest'
+- '&a/lc randomspawn <name> <radius> &b: make a chest respawn randomly in the specified
+  radius (0 to disable)'
+- '&a/lc reload &b: reloads the plugin'
+- '&a/lc remove <name> &b: removes the given chest'
+- '&a/lc respawn <name> &b: respawn a chest'
+- '&a/lc respawnall [world] &b: respawns all chests, optionally in a specific world'
+- '&a/lc setholo <name> <text> &b: set hologram of given chest'
+- '&a/lc setpos &b: edit the position of a chest'
+- '&a/lc setprotection <name> <time> &b: set the spawn protection time in seconds
+  for a chest'
+- '&a/lc settime <name> &b: sets the respawn time of a chest in minutes'
+- '&a/lc togglefall <name> &b: enable/disable the fall effect for a chest'
+- '&a/lc tp <name> &b: teleports you to a chest'
+removedHolograms: '&aSuccessfully removed &b[Number] LootChest holograms.'

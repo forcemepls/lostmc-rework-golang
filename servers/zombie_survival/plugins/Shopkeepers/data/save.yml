@@ -1,0 +1,4128 @@
+# This file is not intended to be manually modified! If you want to manually edit this file anyway, ensure that the server is not running currently and that you have prepared a backup of this file.
+
+data-version: 3|2|3465
+'2':
+  uniqueId: 4eb1272a-391f-4d24-9549-a4c7e4a4e0f8
+  world: world
+  x: 28
+  y: 58
+  z: -342
+  yaw: 66.25849
+  type: admin
+  name: Обменник
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:toolsmith
+    villagerType: minecraft:desert
+    villagerLevel: 3
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 10
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 10
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 10
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LAPIS_LAZULI
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Алмазная монета","italic":false,"color":"aqua","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 10
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '5':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 10
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LAPIS_LAZULI
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Алмазная монета","italic":false,"color":"aqua","bold":true}]'
+    '6':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 10
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '7':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 10
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '8':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 10
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+  snapshots: []
+'3':
+  uniqueId: 3159ed3b-f10b-43de-938b-5f151e410370
+  world: world
+  x: 18
+  y: 58
+  z: -342
+  yaw: 53.37065
+  type: admin
+  name: Оружейник
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:fletcher
+    villagerType: minecraft:snow
+    villagerLevel: 5
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: STICK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Бита","italic":false,"color":"dark_red","bold":true}]'
+          enchants:
+            KNOCKBACK: 1
+            DAMAGE_ALL: 4
+          repair-cost: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: WOODEN_SWORD
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: STONE_SWORD
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: IRON_SWORD
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '5':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: DIAMOND_SWORD
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '6':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: NETHERITE_SWORD
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LAPIS_LAZULI
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Алмазная монета","italic":false,"color":"aqua","bold":true}]'
+    '7':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: BOW
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '8':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: CROSSBOW
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '9':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ARROW
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '10':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: TIPPED_ARROW
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:poison
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '11':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: TIPPED_ARROW
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:long_poison
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '12':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: TIPPED_ARROW
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:slowness
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '13':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: TIPPED_ARROW
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:strong_slowness
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '14':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: TIPPED_ARROW
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:weakness
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '15':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: TIPPED_ARROW
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:harming
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '16':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: TIPPED_ARROW
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:strong_harming
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+  snapshots: []
+'5':
+  uniqueId: 4e35d16a-316d-44fd-b9ba-54fe4f2a46dd
+  world: world
+  x: 18
+  y: 58
+  z: -336
+  yaw: 262.4509
+  type: admin
+  name: Бронник
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:leatherworker
+    villagerType: minecraft:desert
+    villagerLevel: 4
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LEATHER_HELMET
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 7
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LEATHER_CHESTPLATE
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 8
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LEATHER_LEGGINGS
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 7
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LEATHER_BOOTS
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '5':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: CHAINMAIL_HELMET
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '6':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: CHAINMAIL_CHESTPLATE
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '7':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: CHAINMAIL_LEGGINGS
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '8':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: CHAINMAIL_BOOTS
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '9':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: IRON_HELMET
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '10':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: IRON_CHESTPLATE
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '11':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: IRON_LEGGINGS
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '12':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: IRON_BOOTS
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '13':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: DIAMOND_HELMET
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '14':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: DIAMOND_CHESTPLATE
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '15':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: DIAMOND_LEGGINGS
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '16':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: DIAMOND_BOOTS
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '17':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: NETHERITE_HELMET
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LAPIS_LAZULI
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Алмазная монета","italic":false,"color":"aqua","bold":true}]'
+    '18':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: NETHERITE_CHESTPLATE
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LAPIS_LAZULI
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Алмазная монета","italic":false,"color":"aqua","bold":true}]'
+    '19':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: NETHERITE_LEGGINGS
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LAPIS_LAZULI
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Алмазная монета","italic":false,"color":"aqua","bold":true}]'
+    '20':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: NETHERITE_BOOTS
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LAPIS_LAZULI
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Алмазная монета","italic":false,"color":"aqua","bold":true}]'
+    '21':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: TOTEM_OF_UNDYING
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '22':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SHIELD
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+  snapshots: []
+'6':
+  uniqueId: b58a7ed4-4113-427e-ab80-8f3238ed6395
+  world: world
+  x: 28
+  y: 58
+  z: -336
+  yaw: 326.34946
+  type: admin
+  name: Скупщик хлама
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:savanna
+    villagerLevel: 4
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ROTTEN_FLESH
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 10
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: POTATO
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 10
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: CARROT
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 10
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: IRON_INGOT
+    '5':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: BONE
+    '6':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: BONE_MEAL
+        amount: 3
+    '7':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ARROW
+    '8':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: STRING
+    '9':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPIDER_EYE
+    '10':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: GLASS_BOTTLE
+    '11':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: COD
+    '12':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SALMON
+    '13':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: PUFFERFISH
+    '14':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: BOWL
+    '15':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: MUSHROOM_STEW
+    '16':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: FLINT
+        amount: 2
+    '17':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: GOLD_NUGGET
+    '18':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 8
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: EMERALD
+    '19':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 8
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: BLAZE_ROD
+    '20':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LAPIS_LAZULI
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Алмазная монета","italic":false,"color":"aqua","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ELYTRA
+    '21':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LAPIS_LAZULI
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Алмазная монета","italic":false,"color":"aqua","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: PLAYER_HEAD
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"italic":false,"color":"#CC1B00","text":"Голова Клинкса"}'
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: bcc900e1-43a8-b519-0269-a64528c03cc1
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Y4OTYxNzhlODkwYzE1ODdkOWMwYzI3OGMxNzU1YzNkNGRmZWM4NzM2NGJmNTlhMDAwNzMyMGQ2NjgwNTc2NiJ9fX0=
+  snapshots: []
+'7':
+  uniqueId: 7d2c62a6-ed59-4bd5-8430-5c01f7aabe4c
+  world: world
+  x: 28
+  y: 58
+  z: -330
+  yaw: 319.46588
+  type: admin
+  name: Скупщик снаряжения
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:armorer
+    villagerType: minecraft:jungle
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LEATHER_HELMET
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LEATHER_CHESTPLATE
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LEATHER_LEGGINGS
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LEATHER_BOOTS
+    '5':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: CHAINMAIL_HELMET
+    '6':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: CHAINMAIL_CHESTPLATE
+    '7':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: CHAINMAIL_LEGGINGS
+    '8':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: CHAINMAIL_BOOTS
+    '9':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: IRON_HELMET
+    '10':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: IRON_CHESTPLATE
+    '11':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: IRON_LEGGINGS
+    '12':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: IRON_BOOTS
+    '13':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: DIAMOND_HELMET
+    '14':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: DIAMOND_CHESTPLATE
+    '15':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: DIAMOND_LEGGINGS
+    '16':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: DIAMOND_BOOTS
+    '17':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: NETHERITE_HELMET
+    '18':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: NETHERITE_CHESTPLATE
+    '19':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: NETHERITE_LEGGINGS
+    '20':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: NETHERITE_BOOTS
+    '21':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: STICK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Бита","italic":false,"color":"dark_red","bold":true}]'
+          enchants:
+            KNOCKBACK: 1
+            DAMAGE_ALL: 4
+          repair-cost: 3
+    '22':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: WOODEN_SWORD
+    '23':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: STONE_SWORD
+    '24':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: DIAMOND_SWORD
+    '25':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: NETHERITE_SWORD
+    '26':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: BOW
+    '27':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: CROSSBOW
+  snapshots: []
+'8':
+  uniqueId: 658ad961-81f6-4d00-a722-cc65ecf317b7
+  world: world
+  x: 18
+  y: 58
+  z: -330
+  yaw: 315.0
+  type: admin
+  name: Библиотекарь
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:librarian
+    villagerType: minecraft:taiga
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: EXPERIENCE_BOTTLE
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DAMAGE_ARTHROPODS: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DAMAGE_ARTHROPODS: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DAMAGE_ARTHROPODS: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 8
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '5':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DAMAGE_ARTHROPODS: 4
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '6':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            FIRE_ASPECT: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '7':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            FIRE_ASPECT: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '8':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            KNOCKBACK: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '9':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            KNOCKBACK: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '10':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            LOOT_BONUS_MOBS: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '11':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            LOOT_BONUS_MOBS: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '12':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            LOOT_BONUS_MOBS: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '13':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DAMAGE_ALL: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 7
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '14':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DAMAGE_ALL: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '15':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DAMAGE_ALL: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 6
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '16':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DAMAGE_ALL: 4
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '17':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DAMAGE_UNDEAD: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 6
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '18':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DAMAGE_UNDEAD: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '19':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DAMAGE_UNDEAD: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '20':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DAMAGE_UNDEAD: 4
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '21':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            SWEEPING_EDGE: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '22':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            SWEEPING_EDGE: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '23':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            SWEEPING_EDGE: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '24':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            ARROW_FIRE: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '25':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            ARROW_INFINITE: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LAPIS_LAZULI
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Алмазная монета","italic":false,"color":"aqua","bold":true}]'
+    '26':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            ARROW_KNOCKBACK: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '27':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            ARROW_KNOCKBACK: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '28':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            MULTISHOT: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '29':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PIERCING: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '30':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PIERCING: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '31':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PIERCING: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '32':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            ARROW_DAMAGE: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 7
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '33':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            ARROW_DAMAGE: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '34':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            ARROW_DAMAGE: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '35':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            ARROW_DAMAGE: 4
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '36':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            QUICK_CHARGE: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '37':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            QUICK_CHARGE: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '38':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            QUICK_CHARGE: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 8
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+  snapshots: []
+'9':
+  uniqueId: c317da3d-b73f-4e2f-bb9e-5a096a2e8211
+  world: world
+  x: 17
+  y: 58
+  z: -330
+  yaw: 325.015
+  type: admin
+  name: Библиотекарь 2
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:librarian
+    villagerType: minecraft:snow
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_EXPLOSIONS: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_EXPLOSIONS: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_EXPLOSIONS: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_EXPLOSIONS: 4
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '5':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_FALL: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '6':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_FALL: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '7':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_FALL: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '8':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_FALL: 4
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '9':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_FIRE: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '10':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_FIRE: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '11':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_FIRE: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '12':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_FIRE: 4
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '13':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_PROJECTILE: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '14':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_PROJECTILE: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '15':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_PROJECTILE: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '16':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_PROJECTILE: 4
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '17':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_ENVIRONMENTAL: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '18':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_ENVIRONMENTAL: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '19':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_ENVIRONMENTAL: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '20':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            PROTECTION_ENVIRONMENTAL: 4
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '21':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            THORNS: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 25
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 20
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '22':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            THORNS: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '23':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            THORNS: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '24':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            MENDING: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+  snapshots: []
+'10':
+  uniqueId: 9452048c-6168-4566-a9c4-7f0ad719a558
+  world: world
+  x: -36
+  y: 58
+  z: -297
+  yaw: 185.42816
+  type: admin
+  name: Зельевар
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:cleric
+    villagerType: minecraft:swamp
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: MILK_BUCKET
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:fire_resistance
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:long_fire_resistance
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:fire_resistance
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '5':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:long_fire_resistance
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '6':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:healing
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '7':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:strong_healing
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '8':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:healing
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '9':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:strong_healing
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '10':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:night_vision
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '11':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:long_night_vision
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '12':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:night_vision
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '13':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:long_night_vision
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '14':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:regeneration
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '15':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:strong_regeneration
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '16':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:regeneration
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '17':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:strong_regeneration
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '18':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:strength
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '19':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:long_strength
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+      item2:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '20':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:strong_strength
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LAPIS_LAZULI
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Алмазная монета","italic":false,"color":"aqua","bold":true}]'
+    '21':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:strength
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '22':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:long_strength
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LAPIS_LAZULI
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Алмазная монета","italic":false,"color":"aqua","bold":true}]'
+    '23':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:strong_strength
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LAPIS_LAZULI
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Алмазная монета","italic":false,"color":"aqua","bold":true}]'
+    '24':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:swiftness
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '25':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:long_swiftness
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 6
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '26':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:strong_swiftness
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 6
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '27':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:swiftness
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '28':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:long_swiftness
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 8
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '29':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:strong_swiftness
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '30':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:invisibility
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '31':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:harming
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '32':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:strong_harming
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 6
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '33':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:poison
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '34':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:long_poison
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '35':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPLASH_POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: minecraft:strong_poison
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+  snapshots: []
+'11':
+  uniqueId: 7765928b-5ad7-4915-9632-71f3d1f50916
+  world: world
+  x: 22
+  y: 58
+  z: -289
+  yaw: 59.76543
+  type: admin
+  name: Продавец еды
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:butcher
+    villagerType: minecraft:plains
+    villagerLevel: 2
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: MELON_SLICE
+        amount: 32
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: BREAD
+        amount: 4
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: COOKED_BEEF
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: GOLDEN_CARROT
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+  snapshots: []
+'13':
+  uniqueId: b43151f7-9e6d-43ed-b074-851d1ae503d5
+  world: world
+  x: -36
+  y: 58
+  z: -304
+  yaw: 115.12205
+  type: admin
+  name: Торговец универсал
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:taiga
+    villagerLevel: 1
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: GOLDEN_APPLE
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_GOLDEN_APPLE
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENDER_PEARL
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: FISHING_ROD
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '5':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: WOODEN_SHOVEL
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '6':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: STONE_SHOVEL
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '7':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: IRON_SHOVEL
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '8':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: DIAMOND_SHOVEL
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '9':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: NETHERITE_SHOVEL
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '10':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DURABILITY: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '11':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DURABILITY: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '12':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DURABILITY: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '13':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DIG_SPEED: 1
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '14':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DIG_SPEED: 2
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '15':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DIG_SPEED: 3
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '16':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DIG_SPEED: 4
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '17':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_BOOK
+        meta:
+          ==: ItemMeta
+          meta-type: ENCHANTED
+          stored-enchants:
+            DIG_SPEED: 5
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+  snapshots: []
+'15':
+  uniqueId: b06f2c87-5602-4e59-ada5-fca35ff8858f
+  world: world
+  x: -15
+  y: 61
+  z: -321
+  yaw: 310.9263
+  type: admin
+  name: Ключи
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:plains
+    villagerLevel: 2
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: TRIPWIRE_HOOK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"bold":true,"text":"ключ от "},{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Обычного
+            Кейса"}],"text":""}'
+          lore:
+          - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Обычный
+            ключ"}],"text":""}'
+          - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Для
+            обычного кейса."}],"text":""}'
+          enchants:
+            LUCK: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          internal: H4sIAAAAAAAA/+NiYOBgEHQuSqyqBBIlqcW6YIqBB0y5ViTmFuSkMgAAANS0wCYAAAA=
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: TRIPWIRE_HOOK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"bold":true,"text":"ключ от "},{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"light_purple","text":"Элитного
+            Кейса"}],"text":""}'
+          lore:
+          - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Элитный
+            ключ"}],"text":""}'
+          - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Для
+            элитного кейса."}],"text":""}'
+          enchants:
+            LUCK: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          internal: H4sIAAAAAAAA/+NiYOBgEHQuSqyqBBIlqcW6YIpByDm/ODczGcxxrUjMLchJZQAAM5C74CwAAAA=
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 3
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: TRIPWIRE_HOOK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '{"extra":[{"bold":true,"text":"ключ от "},{"bold":true,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gold","text":"Легендарного
+            Кейса"}],"text":""}'
+          lore:
+          - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Легендарный
+            ключ"}],"text":""}'
+          - '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"gray","text":"Для
+            легендарного сундука."}],"text":""}'
+          enchants:
+            LUCK: 1
+          ItemFlags:
+          - HIDE_ENCHANTS
+          internal: H4sIAAAAAAAA/+NiYOBgEHQuSqyqBBIlqcW6YIpBILA0MQXMdK1IzC3ISWUAAABDTJAqAAAA
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LAPIS_LAZULI
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Алмазная монета","italic":false,"color":"aqua","bold":true}]'
+  snapshots: []
+'16':
+  uniqueId: 2aba9990-19db-4ebb-a9a9-5bd52d5d712b
+  world: world
+  x: -93
+  y: 39
+  z: 280
+  yaw: 42.361034
+  type: admin
+  name: Подпольный торговец
+  object:
+    type: villager
+    baby: false
+    profession: minecraft:none
+    villagerType: minecraft:jungle
+    villagerLevel: 4
+  recipes:
+    '1':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: MELON_SLICE
+        amount: 32
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '2':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: BREAD
+        amount: 4
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 8
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '3':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: COOKED_BEEF
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    '4':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: GOLDEN_CARROT
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 8
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '5':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ROTTEN_FLESH
+        amount: 2
+    '6':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: POTATO
+    '7':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: CARROT
+    '8':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: IRON_INGOT
+    '9':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: BONE_MEAL
+        amount: 3
+    '10':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ARROW
+        amount: 2
+    '11':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: STRING
+        amount: 2
+    '12':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPIDER_EYE
+    '13':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 2
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: GLASS_BOTTLE
+    '14':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: COD
+    '15':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SALMON
+    '16':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: PUFFERFISH
+    '17':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: BOWL
+    '18':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: FLINT
+        amount: 4
+    '19':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: GOLD_NUGGET
+    '20':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_COPPER
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: EMERALD
+    '21':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ELYTRA
+    '22':
+      resultItem:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+      item1:
+        ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: PLAYER_HEAD
+        meta:
+          ==: ItemMeta
+          meta-type: SKULL
+          display-name: '{"italic":false,"color":"#CC1B00","text":"Голова Клинкса"}'
+          skull-owner:
+            ==: PlayerProfile
+            uniqueId: bcc900e1-43a8-b519-0269-a64528c03cc1
+            properties:
+            - name: textures
+              value: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Y4OTYxNzhlODkwYzE1ODdkOWMwYzI3OGMxNzU1YzNkNGRmZWM4NzM2NGJmNTlhMDAwNzMyMGQ2NjgwNTc2NiJ9fX0=
+  snapshots: []

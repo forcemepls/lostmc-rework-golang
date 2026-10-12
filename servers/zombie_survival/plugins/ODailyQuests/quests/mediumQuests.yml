@@ -1,0 +1,96 @@
+# ==============================================================
+#                        MEDIUM QUESTS FILE
+# ==============================================================
+# Quests must be numbered and increment from 1 to 1.
+# Please be attentive to the indentation and respect the scheme.
+# This could cause several bugs.
+# ==============================================================
+# AVAILABLE QUESTS TYPES :
+# https://ordwenplugins.gitbook.io/odailyquests/quests/quests-types
+# ==============================================================
+# AVAILABLE REWARDS TYPES :
+# https://ordwenplugins.gitbook.io/odailyquests/quests/rewards-types
+# ==============================================================
+# AVAILABLE ENTITY TYPES :
+# https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Entity.html
+# ==============================================================
+# AVAILABLE ITEM TYPES :
+# https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+# ==============================================================
+# AVAILABLE PLUGIN PLACEHOLDERS FOR QUESTS DESCRIPTIONS :
+# %progressBar% is replaced by the progress bar defined in the configuration.
+# %progress% is replaced by the progression of the quest.
+# %required% is replaced by the required amount to complete the quest.
+# ==============================================================
+# More tips available on Wiki :
+# https://ordwenplugins.gitbook.io/odailyquests/
+# Need help ? https://discord.com/invite/NPAUE7kTgJ
+# For more affected objects or types, please make suggestion.
+# ==============================================================
+quests:
+  1:
+    name: "&aС огоньком"
+    menu_item: BLAZE_ROD
+    description:
+      - "&bРаздобудь огненный стержень."
+      - "&bНаграда: 3 осмиевые монеты"
+    quest_type: GET
+    required_item: BLAZE_ROD
+    required_amount: 1
+    reward:
+      reward_type: COMMAND
+      commands:
+        - "give %player_name% minecraft:raw_iron{display:{Name:\"[\\\"\\\",{\\\"text\\\":\\\"Осмиевая монета\\\",\\\"italic\\\":false,\\\"color\\\":\\\"dark_green\\\",\\\"bold\\\":true}]\"}} 3"
+  2:
+    name: "&aЛюбимчик жителей"
+    menu_item: EMERALD
+    description:
+      - "&bНайди изумруд, пожалуйста!"
+      - "&bНаграда: 3 осмиевые монеты"
+    quest_type: GET
+    required_item: EMERALD
+    required_amount: 1
+    reward:
+      reward_type: COMMAND
+      commands:
+        - "give %player_name% minecraft:raw_iron{display:{Name:\"[\\\"\\\",{\\\"text\\\":\\\"Осмиевая монета\\\",\\\"italic\\\":false,\\\"color\\\":\\\"dark_green\\\",\\\"bold\\\":true}]\"}} 3"
+  3:
+    name: "&aАй, колется!"
+    menu_item: PUFFERFISH
+    description:
+      - "&bВылови-ка для меня иглобрюха."
+      - "&bНаграда: 3 осмиевые монеты"
+    quest_type: GET
+    required_item: PUFFERFISH
+    required_amount: 1
+    reward:
+      reward_type: COMMAND
+      commands:
+        - "give %player_name% minecraft:raw_iron{display:{Name:\"[\\\"\\\",{\\\"text\\\":\\\"Осмиевая монета\\\",\\\"italic\\\":false,\\\"color\\\":\\\"dark_green\\\",\\\"bold\\\":true}]\"}} 3"
+  4:
+    name: "&aГрудак"
+    menu_item: IRON_CHESTPLATE
+    description:
+      - "&bНайди для меня железный нагрудник."
+      - "&bНаграда: 5 осмиевых монет"
+    quest_type: GET
+    required_item: IRON_CHESTPLATE
+    required_amount: 1
+    reward:
+      reward_type: COMMAND
+      commands:
+        - "give %player_name% minecraft:raw_iron{display:{Name:\"[\\\"\\\",{\\\"text\\\":\\\"Осмиевая монета\\\",\\\"italic\\\":false,\\\"color\\\":\\\"dark_green\\\",\\\"bold\\\":true}]\"}} 5"
+  5:
+    name: "&aФермер, снова?"
+    menu_item: IRON_SHOVEL
+    description:
+      - "&bМожешь... пожалуйс..."
+      - "&bПринеси мне, пожалуйста, железную лопату."
+      - "&bНаграда: 3 осмиевые монеты"
+    quest_type: GET
+    required_item: IRON_SHOVEL
+    required_amount: 1
+    reward:
+      reward_type: COMMAND
+      commands:
+        - "give %player_name% minecraft:raw_iron{display:{Name:\"[\\\"\\\",{\\\"text\\\":\\\"Осмиевая монета\\\",\\\"italic\\\":false,\\\"color\\\":\\\"dark_green\\\",\\\"bold\\\":true}]\"}} 3"

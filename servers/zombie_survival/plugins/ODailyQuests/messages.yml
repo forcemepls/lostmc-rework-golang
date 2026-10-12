@@ -1,0 +1,70 @@
+# НИКОГДА НЕ УДАЛЯЙ %variable%
+# Сообщения поддерживают HEX-коды цветов.
+
+player_help: |
+  &a&nИгровые команды:
+  &e/dq me &a: посмотреть свои квесты
+  &e/dq reroll <index> &a: перезапустить квест (нужны права)
+  &e/dq show <global/easy/medium/hard> &a: посмотреть квесты выбранной категории
+admin_help: |
+  &c&nАдмин-команды:
+  &e/dqa complete <player> <index> &a: завершить квест игрока
+  &e/dqa customcomplete <player> <index> <amount> &a: завершить квест особого типа
+  &e/dqa reset <quests/total> <player> &a: выдать игроку новые квесты или сбросить его общий прогресс
+  &e/dqa add total <player> <amount> &a: добавить игроку выполненные квесты
+  &e/dqa reroll <player> <index> &a: перезапустить квест игрока по индексу
+  &e/dqa show <player> &a: посмотреть квесты игрока
+no_permission: '&cУ вас нет прав.'
+no_permission_category: '&cУ вас нет прав просматривать эту категорию.'
+player_only: '&cТолько игрок может выполнить эту команду.'
+invalid_category: '&cНеверная категория квеста.'
+invalid_player: '&cТакого игрока нет или он оффлайн.'
+invalid_quest_id: '&cВы должны указать правильный ID квеста.'
+invalid_quest_index: '&cУказанный индекс неверный.'
+invalid_amount: '&cУказанное количество неверное.'
+categorized_enabled: '&cВключены категоризированные квесты, глобальное меню недоступно.'
+categorized_disabled: '&cКатегоризированные квесты отключены, доступно только глобальное
+  меню.'
+global_disabled: '&cГлобальные квесты отключены, доступны только категориальные меню.'
+already_achieved: '&cЭтот квест уже выполнен.'
+hologram_categorized_enabled: '&cВключены категоризированные квесты, невозможно создать
+  глобальный голограм.'
+hologram_categorized_disabled: '&cКатегоризированные квесты отключены, невозможно
+  создать голограммы категорий.'
+hologram_deleted: '&aГолограмма успешно удалена.'
+hologram_invalid_index: '&cНеверный индекс голограммы.'
+quests_in_progress: '&eУ вас ещё есть незавершённые ежедневные квесты!'
+all_quests_achieved_connect: '&aВы выполнили все свои ежедневные квесты!'
+quests_renewed: '&aУ вас новые ежедневные квесты!'
+quests_renewed_admin: '&eВы сбросили квесты игрока %target%.'
+quest_rerolled: '&aВы перезапустили свой квест №%index%!'
+quest_rerolled_admin: '&eВы перезапустили квест №%index% игрока %target%.'
+add_total_admin: '&eВы добавили %amount% к общему количеству квестов игрока %target%.'
+add_total_target: '&eАдминистратор добавил %amount% к вашему общему количеству квестов.'
+quest_achieved: '&aВы завершили квест &e%questName%&a, отлично!'
+all_quests_achieved: '&aВы выполнили все ежедневные квесты, молодец!'
+easy_reward: '&aВы завершили все лёгкие квесты!'
+medium_reward: '&aВы завершили все средние квесты!'
+hard_reward: '&aВы завершили все сложные квесты!'
+not_enough_items: '&cУ вас недостаточно предметов для выполнения этого квеста.'
+total_amount_reset: '&eВаше общее количество выполненных квестов было сброшено администратором.'
+total_amount_reset_admin: '&eОбщее количество выполненных квестов игрока %target%
+  было сброшено администратором.'
+world_disabled: '&cВ этом мире нельзя выполнять квесты.'
+not_required_world: '&cЭтот квест нельзя выполнить в данном мире.'
+not_required_region: '&cЭтот квест нельзя выполнить в данной зоне.'
+reward_command: '&aВы получили награду.'
+reward_exp_levels: '&aВы получили &e%rewardAmount% &bуровней опыта&a.'
+reward_exp_points: '&aВы получили &e%rewardAmount% &bочков опыта&a.'
+reward_money: '&aВы получили &e%rewardAmount% &b$&a.'
+reward_points: '&aВы получили &e%rewardAmount% &bочков&a.'
+reward_coins_engine: '&aВы получили &e%rewardAmount% &b%currencyName%&a.'
+new_day: '&6Начался новый день!'
+too_far: '&cВы слишком далеко от нужного места.'
+bad_world: '&cВы находитесь в неправильном мире.'
+placeholder_api_not_enabled: '&cПлагин PlaceholderAPI не включён. Сообщите администратору.'
+placeholder_not_number: '&cПлейсхолдер %placeholder% не является числом. Сообщите
+  администратору.'
+cannot_complete_quest_with_off_hand: '&cВсе предметы должны быть в вашем инвентаре,
+  а не во второй руке.'
+cannot_reroll_if_achieved: '&cВы не можете перезапустить уже выполненный квест!'

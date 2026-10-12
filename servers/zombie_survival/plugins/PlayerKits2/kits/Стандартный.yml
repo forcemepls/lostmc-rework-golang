@@ -1,0 +1,72 @@
+cooldown: 86400
+one_time: false
+auto_armor: false
+permission_required: true
+clear_inventory: false
+save_original_items: true
+allow_placeholders_on_original_items: false
+display:
+  default:
+    id: STONE_SWORD
+    name: '&c&l%kit_name% &cКомплект'
+    amount: 1
+    lore:
+    - '&fЭто описание комплекта.'
+    - ''
+    - '&7Редактируйте его в файле &c%kit_name%.yml'
+    - '&7или с помощью &c/kit edit %kit_name%'
+    item_flags:
+    - HIDE_ATTRIBUTES
+  no_permission:
+    id: BARRIER
+    name: '&c&l%kit_name% &cКомплект'
+    amount: 1
+    lore:
+    - '&cУ вас нет прав для получения'
+    - '&cэтого комплекта.'
+  cooldown:
+    id: STONE_SWORD
+    name: '&c&l%kit_name% &cКомплект'
+    amount: 1
+    lore:
+    - '&cВы должны подождать &7%time%'
+    - '&cчтобы снова получить этот комплект.'
+    item_flags:
+    - HIDE_ATTRIBUTES
+items:
+  '1':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3465
+      type: STICK
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '["",{"text":"Бита","italic":false,"color":"dark_red","bold":true}]'
+        enchants:
+          KNOCKBACK: 1
+          DAMAGE_ALL: 4
+        repair-cost: 3
+    preview_slot: 0
+  '2':
+    original:
+      ==: org.bukkit.inventory.ItemStack
+      v: 3465
+      type: RAW_COPPER
+      amount: 10
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: '["",{"text":"Медная монета","italic":false,"color":"dark_green","bold":true}]'
+    preview_slot: 1
+actions:
+  claim:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;2'
+      execute_before_items: false
+      count_as_item: false
+  error:
+    '1':
+      action: 'playsound: BLOCK_NOTE_BLOCK_PLING;10;0.1'
+      execute_before_items: false
+      count_as_item: false

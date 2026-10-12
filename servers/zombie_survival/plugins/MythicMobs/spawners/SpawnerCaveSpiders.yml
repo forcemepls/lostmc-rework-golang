@@ -1,0 +1,27 @@
+SpawnerCaveSpiders:
+  MobName: CAVE_SPIDER
+  World: world
+  X: -123
+  Y: 40
+  Z: 66
+  Yaw: 0.0
+  Pitch: 0.0
+  Radius: 0.0
+  RadiusY: 0.0
+  UseTimer: true
+  MaxMobs: '4'
+  MobLevel: '1'
+  MobsPerSpawn: 1
+  Cooldown: 10
+  Warmup: 30
+  ActivationRange: 32.0
+  ScalingRange: 25.0
+  LeashRange: 30.0
+  HealOnLeash: false
+  ResetThreatOnLeash: false
+  Breakable: false
+  CheckForPlayers: true
+  ShowFlames: false
+  Conditions: []
+  SpawnConditions: []
+  CooldownTimer: 1

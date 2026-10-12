@@ -1,0 +1,27 @@
+newz4:
+  MobName: City_Skeleton
+  World: world
+  X: -83
+  Y: 51
+  Z: 74
+  Yaw: 0.0
+  Pitch: 0.0
+  Radius: 0.0
+  RadiusY: 0.0
+  UseTimer: true
+  MaxMobs: '15'
+  MobLevel: '1'
+  MobsPerSpawn: 1
+  Cooldown: 10
+  Warmup: 10
+  ActivationRange: 32.0
+  ScalingRange: 25.0
+  LeashRange: 55.0
+  HealOnLeash: false
+  ResetThreatOnLeash: false
+  Breakable: false
+  CheckForPlayers: true
+  ShowFlames: false
+  Conditions: []
+  SpawnConditions: []
+  CooldownTimer: 1

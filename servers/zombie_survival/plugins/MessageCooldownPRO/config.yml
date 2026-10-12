@@ -1,0 +1,26 @@
+# config.yml
+# MessageCooldownPRO Configuration
+# ------------------------------
+
+# Cooldown settings in seconds for different permission groups
+cooldowns:
+  # Default cooldown for players (msgcooldown.default)
+  default: 5
+  
+  # Premium tier cooldown (msgcooldown.premium)
+  premium: 3
+  
+  # VIP tier cooldown (msgcooldown.vip)
+  vip: 1
+
+# Message settings
+messages:
+  # Message displayed when player tries to chat during cooldown
+  # <seconds> will be replaced with remaining time
+  cooldown-message: "&cПодождите &e<seconds> сек., &cпрежде чем написать сообщение!"
+  
+  # The line format used to make the cooldown message stand out
+  line-format: "&7&m------------------------------"
+
+# Debug mode (set to true for additional console logging)
+debug: false

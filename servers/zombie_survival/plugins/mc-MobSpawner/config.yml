@@ -1,0 +1,103 @@
+prefix: '&#CE6012[МобСпавнер]'
+
+storage:
+  # Drivers: SQLite, MySQL, H2
+  # Recommended: H2
+  driver: "h2"
+
+  host: "localhost"
+  port: 3306
+  name: "database_name"
+  username: "database_username"
+  password: "database_password"
+
+  pool:
+    maximumPoolSize: 10
+    minimumIdle: 5
+    connectionTimeout: 30000
+    maxLifetime: 1800000
+    idleTimeout: 600000
+
+locale: en
+
+setup-mode:
+  settings:
+    restore-inventory: true
+    night-vision: true
+    flight: false
+    gamemode: CREATIVE
+    spawner-visibility:
+      mode: PARTICLE # or MATERIAL
+      type: WAX_ON # or STONE
+  items:
+    view-all:
+      slot: 0
+      type: "ENDER_EYE"
+      name: "&#E4FB08Просмотреть все спавнеры &7[ПКМ]"
+      lore:
+        - "&8- настройка спавнера"
+        - "&f"
+        - "&fПКМ и отобразите"
+        - "&fактивные спавнеры."
+        - "&f"
+        - "&eПКМ: использовать"
+    place-spawner:
+      slot: 2
+      type: "BEACON"
+      name: "&#08FBC0Добавить спавнер &7[Разместить]"
+      lore:
+        - "&8- настройка спавнера"
+        - "&f"
+        - "&fПКМ на блок и"
+        - "&fразместите выбранный спавнер."
+        - "&f"
+        - "&eПКМ: разместить"
+    remove-spawner:
+      slot: 3
+      type: "BLAZE_ROD"
+      name: "&#FB5708Удалить спавнер &7[ЛКМ]"
+      lore:
+        - "&8- настройка спавнера"
+        - "&f"
+        - "&fЛКМ на блок, где размещён"
+        - "&fспавнер, удалит его."
+        - "&f"
+        - "&eЛКМ: удалить"
+    spawner-info:
+      slot: 5
+      type: "HONEYCOMB"
+      name: "&#FFA923Информация о спавнере &7[ПКМ]"
+      lore:
+        - "&8- настройка спавнера"
+        - "&f"
+        - "&fНажмите ПКМ на блок, в котором вы разместили спавнер,"
+        - "&fчтобы получить необходимую информацию."
+        - "&f"
+        - "&eПКМ: использовать"
+    select-spawner:
+      slot: 7
+      type: "BOOK"
+      name: "&#2382FFВыбрать спавнер &7[ПКМ]"
+      lore:
+        - "&8- настройка спавнера"
+        - "&f"
+        - "&fНажмите ПКМ на предмет и выберите"
+        - "&fспавнер на ваш выбор."
+        - "&f"
+        - "&eПКМ: использовать"
+    leave-setup-mode:
+      slot: 8
+      type: "TNT_MINECART"
+      name: "&#C10000Выйти из режима настройки &7[ПКМ]"
+      lore:
+        - "&8- настройка спавнера"
+        - "&f"
+        - "&fНажмите ПКМ на предмет, чтобы"
+        - "&fвыйти из режима настройки!"
+        - "&f"
+        - "&eПКМ: использовать"
+
+update-checker:
+  enable: true
+
+version: '1'

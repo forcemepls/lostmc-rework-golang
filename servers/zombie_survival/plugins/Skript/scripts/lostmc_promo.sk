@@ -1,0 +1,9 @@
+command /lostmc:
+    trigger:
+        if {lostmc_used::%player's uuid%} is not set:
+            set {_key} to tripwire hook named "&lключ от &7&lОбычного Кейса" with lore "&7Обычный ключ" and "&7Для обычного кейса."
+            give 5 of {_key} to player
+            send "&aВы получили 5 ключей от Обычного Кейса!"
+            set {lostmc_used::%player's uuid%} to true
+        else:
+            send "&cВы уже использовали промокод ранее!"

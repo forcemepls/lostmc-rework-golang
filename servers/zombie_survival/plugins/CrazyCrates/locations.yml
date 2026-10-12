@@ -1,0 +1,19 @@
+Locations:
+  '2':
+    Crate: CrateExample
+    World: world
+    X: -10
+    Y: 62
+    Z: -329
+  '1':
+    Crate: CosmicCrateExample
+    World: world
+    X: -7
+    Y: 62
+    Z: -324
+  '3':
+    Crate: QuadCrateExample
+    World: world
+    X: -23
+    Y: 62
+    Z: -316

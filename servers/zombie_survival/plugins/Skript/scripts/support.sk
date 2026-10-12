@@ -1,0 +1,12 @@
+command /support:
+    trigger:
+        send " "
+        send "&2▼▼▼ Команды сервера ▼▼▼"
+        send "&a§l〔§aКоманды сервера§l〕§a§l: /support"
+        send "&a§l〔§aИнструктаж§l〕§a§l: /guide"
+        send "§a&l〔§aВаша статистика§l〕§a§l: /stats"
+        send "§a§l〔§aОбмен с игроком§l〕§a§l: /trade <никнейм>"
+        send "§a§l〔§aВключить/выключить обмен§l〕§a§l: /trade toggle"
+        send "§a§l〔§aОбмен с игроком§l〕§a§l: shift + ПКМ"
+        send "§a§l〔§aЛичное сообщение§l〕§a§l: /msg <никнейм>"
+        send " "

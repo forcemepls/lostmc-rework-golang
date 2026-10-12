@@ -1,0 +1,4 @@
+on command "quests":
+    if player is in region "pvp_arena":
+        cancel event
+        send "&cТы не можешь использовать /quests на арене!" to player

@@ -1,0 +1,12 @@
+hubCommand: enable
+spawnCommand: enable
+onRespawn: spawn
+onJoin: hub
+hubWorld:
+  ==: org.bukkit.Location
+  world: world
+  x: -58.5
+  y: 200.0
+  z: 61.5
+  pitch: -1.5000305
+  yaw: -180.15254

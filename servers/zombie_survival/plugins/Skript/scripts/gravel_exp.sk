@@ -1,0 +1,3 @@
+on break of GRAVEL:
+    cancel event
+    give player 2 to 4 experience points

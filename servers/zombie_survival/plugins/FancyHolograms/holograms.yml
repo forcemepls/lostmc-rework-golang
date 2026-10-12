@@ -1,0 +1,281 @@
+version: 2 # DO NOT CHANGE
+holograms:
+  info:
+    type: TEXT
+    location:
+      world: world
+      x: -1.5
+      y: 60.5
+      z: -357.5
+      yaw: 180.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.5
+    scale_y: 1.5
+    scale_z: 1.5
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - <gradient:green:#caf28d>&lСправочник сервера</gradient>
+    - ''
+    - '&7&l/support &7- команды сервера'
+    - '&7&l/guide &7- руководство по игре'
+    - ''
+    - '&7&l/lostmc &7- промокод новичка'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: '#c8000000'
+    billboard: fixed
+    block_brightness: 15
+    sky_brightness: 0
+  creates:
+    type: TEXT
+    location:
+      world: world
+      x: -11.520000457763672
+      y: 62.5
+      z: -314.30999755859375
+      yaw: -179.21893
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - ''
+    - '<gradient:green:#caf28d>&lПредпросмотр содержимого: ЛКМ</gradient>'
+    - <gradient:green:#caf28d>&l---</gradient>
+    text_shadow: false
+    see_through: false
+    billboard: fixed
+    background: '#c8000000'
+    text_alignment: center
+    update_text_interval: -1
+  path_of_glory:
+    type: TEXT
+    location:
+      world: world
+      x: 23.49167823791504
+      y: 58.0
+      z: -324.5798645019531
+      yaw: 179.73035
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - ''
+    - ''
+    - '&6========== Тропа Славы =========='
+    - ''
+    - '&e Рейтинг игроков сервера'
+    - ''
+    - '&6➤ &eУбийства'
+    - '&6➤ &eНаигранное временя'
+    - '&6➤ &e... и другие достижения!'
+    - ''
+    - ''
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    billboard: fixed
+    background: '#c8000000'
+  top_kills:
+    type: TEXT
+    location:
+      world: world
+      x: 32.79999923706055
+      y: 58.0
+      z: -321.0
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    billboard: fixed
+    text:
+    - '&6========== &4Мастера боя за всё время &6=========='
+    - ''
+    - '&61. &e%ajlb_lb_statistic_player_kills_1_alltime_name% &7- &e%ajlb_lb_statistic_player_kills_1_alltime_value%'
+    - '&62. &e%ajlb_lb_statistic_player_kills_2_alltime_name% &7- &e%ajlb_lb_statistic_player_kills_2_alltime_value%'
+    - '&63. &e%ajlb_lb_statistic_player_kills_3_alltime_name% &7- &e%ajlb_lb_statistic_player_kills_3_alltime_value%'
+    - '&64. &e%ajlb_lb_statistic_player_kills_4_alltime_name% &7- &e%ajlb_lb_statistic_player_kills_4_alltime_value%'
+    - '&65. &e%ajlb_lb_statistic_player_kills_5_alltime_name% &7- &e%ajlb_lb_statistic_player_kills_5_alltime_value%'
+    - '&66. &e%ajlb_lb_statistic_player_kills_6_alltime_name% &7- &e%ajlb_lb_statistic_player_kills_6_alltime_value%'
+    - '&67. &e%ajlb_lb_statistic_player_kills_7_alltime_name% &7- &e%ajlb_lb_statistic_player_kills_7_alltime_value%'
+    - '&68. &e%ajlb_lb_statistic_player_kills_8_alltime_name% &7- &e%ajlb_lb_statistic_player_kills_8_alltime_value%'
+    - '&69. &e%ajlb_lb_statistic_player_kills_9_alltime_name% &7- &e%ajlb_lb_statistic_player_kills_9_alltime_value%'
+    - '&610. &e%ajlb_lb_statistic_player_kills_10_alltime_name% &7- &e%ajlb_lb_statistic_player_kills_10_alltime_value%'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 6000
+    background: '#c8000000'
+  top_kills_month:
+    type: TEXT
+    location:
+      world: world
+      x: 32.79999923706055
+      y: 58.0
+      z: -314.0
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&6========== &4Мастера боя за месяц &6=========='
+    - ''
+    - '&61. &e%ajlb_lb_statistic_player_kills_1_monthly_name% &7- &e%ajlb_lb_statistic_player_kills_1_monthly_value%'
+    - '&62. &e%ajlb_lb_statistic_player_kills_2_monthly_name% &7- &e%ajlb_lb_statistic_player_kills_2_monthly_value%'
+    - '&63. &e%ajlb_lb_statistic_player_kills_3_monthly_name% &7- &e%ajlb_lb_statistic_player_kills_3_monthly_value%'
+    - '&64. &e%ajlb_lb_statistic_player_kills_4_monthly_name% &7- &e%ajlb_lb_statistic_player_kills_4_monthly_value%'
+    - '&65. &e%ajlb_lb_statistic_player_kills_5_monthly_name% &7- &e%ajlb_lb_statistic_player_kills_5_monthly_value%'
+    - '&66. &e%ajlb_lb_statistic_player_kills_6_monthly_name% &7- &e%ajlb_lb_statistic_player_kills_6_monthly_value%'
+    - '&67. &e%ajlb_lb_statistic_player_kills_7_monthly_name% &7- &e%ajlb_lb_statistic_player_kills_7_monthly_value%'
+    - '&68. &e%ajlb_lb_statistic_player_kills_8_monthly_name% &7- &e%ajlb_lb_statistic_player_kills_8_monthly_value%'
+    - '&69. &e%ajlb_lb_statistic_player_kills_9_monthly_name% &7- &e%ajlb_lb_statistic_player_kills_9_monthly_value%'
+    - '&610. &e%ajlb_lb_statistic_player_kills_10_monthly_name% &7- &e%ajlb_lb_statistic_player_kills_10_monthly_value%'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 6000
+    background: '#c8000000'
+    billboard: fixed
+  top_hours:
+    type: TEXT
+    location:
+      world: world
+      x: 32.79999923706055
+      y: 58.0
+      z: -307.0
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&6========== &4Ветераны времени за всё время &6=========='
+    - ''
+    - '&61. &e%ajlb_lb_statistic_hours_played_1_alltime_name% &7- &e%ajlb_lb_statistic_hours_played_1_alltime_value%
+      ч.'
+    - '&62. &e%ajlb_lb_statistic_hours_played_2_alltime_name% &7- &e%ajlb_lb_statistic_hours_played_2_alltime_value%
+      ч.'
+    - '&63. &e%ajlb_lb_statistic_hours_played_3_alltime_name% &7- &e%ajlb_lb_statistic_hours_played_3_alltime_value%
+      ч.'
+    - '&64. &e%ajlb_lb_statistic_hours_played_4_alltime_name% &7- &e%ajlb_lb_statistic_hours_played_4_alltime_value%
+      ч.'
+    - '&65. &e%ajlb_lb_statistic_hours_played_5_alltime_name% &7- &e%ajlb_lb_statistic_hours_played_5_alltime_value%
+      ч.'
+    - '&66. &e%ajlb_lb_statistic_hours_played_6_alltime_name% &7- &e%ajlb_lb_statistic_hours_played_6_alltime_value%
+      ч.'
+    - '&67. &e%ajlb_lb_statistic_hours_played_7_alltime_name% &7- &e%ajlb_lb_statistic_hours_played_7_alltime_value%
+      ч.'
+    - '&68. &e%ajlb_lb_statistic_hours_played_8_alltime_name% &7- &e%ajlb_lb_statistic_hours_played_8_alltime_value%
+      ч.'
+    - '&69. &e%ajlb_lb_statistic_hours_played_9_alltime_name% &7- &e%ajlb_lb_statistic_hours_played_9_alltime_value%
+      ч.'
+    - '&610. &e%ajlb_lb_statistic_hours_played_10_alltime_name% &7- &e%ajlb_lb_statistic_hours_played_10_alltime_value%
+      ч.'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 6000
+    background: '#c8000000'
+    billboard: fixed
+  top_hours_month:
+    type: TEXT
+    location:
+      world: world
+      x: 32.79999923706055
+      y: 58.0
+      z: -299.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&6========== &4Добытчики гравия за всё время &6=========='
+    - ''
+    - '&61. &e%ajlb_lb_statistic_mine_block:gravel_1_alltime_name% &7- &e%ajlb_lb_statistic_mine_block:gravel_1_alltime_value%
+      шт.'
+    - '&62. &e%ajlb_lb_statistic_mine_block:gravel_2_alltime_name% &7- &e%ajlb_lb_statistic_mine_block:gravel_2_alltime_value%
+      шт.'
+    - '&63. &e%ajlb_lb_statistic_mine_block:gravel_3_alltime_name% &7- &e%ajlb_lb_statistic_mine_block:gravel_3_alltime_value%
+      шт.'
+    - '&64. &e%ajlb_lb_statistic_mine_block:gravel_4_alltime_name% &7- &e%ajlb_lb_statistic_mine_block:gravel_4_alltime_value%
+      шт.'
+    - '&65. &e%ajlb_lb_statistic_mine_block:gravel_5_alltime_name% &7- &e%ajlb_lb_statistic_mine_block:gravel_5_alltime_value%
+      шт.'
+    - '&66. &e%ajlb_lb_statistic_mine_block:gravel_6_alltime_name% &7- &e%ajlb_lb_statistic_mine_block:gravel_6_alltime_value%
+      шт.'
+    - '&67. &e%ajlb_lb_statistic_mine_block:gravel_7_alltime_name% &7- &e%ajlb_lb_statistic_mine_block:gravel_7_alltime_value%
+      шт.'
+    - '&68. &e%ajlb_lb_statistic_mine_block:gravel_8_alltime_name% &7- &e%ajlb_lb_statistic_mine_block:gravel_8_alltime_value%
+      шт.'
+    - '&69. &e%ajlb_lb_statistic_mine_block:gravel_9_alltime_name% &7- &e%ajlb_lb_statistic_mine_block:gravel_9_alltime_value%
+      шт.'
+    - '&610. &e%ajlb_lb_statistic_mine_block:gravel_10_alltime_name% &7- &e%ajlb_lb_statistic_mine_block:gravel_10_alltime_value%
+      шт.'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: 6000
+    background: '#c8000000'
+    billboard: fixed

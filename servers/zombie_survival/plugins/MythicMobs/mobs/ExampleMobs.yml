@@ -1,0 +1,112 @@
+Zombie_under_creeper:
+  Type: ZOMBIE
+  Health: 20
+  Damage: 8
+  Options:
+    Despawn: false
+Skeleton_under_creep:
+  Type: SKELETON
+  Health: 20
+  Damage: 6
+  Options:
+    Despawn: false
+Stray_under_creep:
+  Type: STRAY
+  Health: 20
+  Damage: 6
+  Options:
+    Despawn: false
+Stray_around_clinkz:
+  Type: STRAY
+  Health: 60
+  Damage: 30
+  Options:
+    Despawn: false
+City_Zombie:
+  Type: ZOMBIE
+  Health: 35
+  Damage: 8
+  Options:
+    PreventSunburn: true
+    Despawn: false
+City_Spider:
+  Type: SPIDER
+  Health: 35
+  Damage: 8
+  Options:
+    Despawn: false
+City_Skeleton:
+  Type: SKELETON
+  Health: 20 # дефолт хп?
+  Damage: 5
+  Options:
+    PreventSunburn: true
+    Despawn: false   
+Ship_Vindicator:
+  Type: VINDICATOR
+  Health: 24
+  Damage: 13
+  Option:
+    Despawn: false
+Creep_Blaze:
+  Type: BLAZE
+  Health: 20
+  Damage: 6
+  Option:
+    Despawn: false
+Witch_Under_Reddeserd:
+  Type: WITCH
+  Health: 100
+  Damage: 10
+  Option:
+    Despawn: false
+    PreventOtherDrops: true
+    PreventMobKillDrops: false
+    KnockbackResistance: 1
+  Drops:
+    - totem_of_undying 1 0.3
+    - experience_bottle 64 1
+Cave_Spider:
+  Type: CAVE_SPIDER
+  Health: 16
+  Damage: 7
+  Options:
+    Despawn: false
+Desert_Wither:
+  Type: WITHER_SKELETON
+  Display: '<#cc1b00>☠ Клинкс'
+  Health: 160
+  Damage: 15
+  BossBar:
+    Enabled: true
+    Range: 15
+    Style: SEGMENTED_6
+    CreateFog: true
+    DarkenSky: true
+  Equipment:
+    - PLAYER_HEAD{skullTexture=eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Y4OTYxNzhlODkwYzE1ODdkOWMwYzI3OGMxNzU1YzNkNGRmZWM4NzM2NGJmNTlhMDAwNzMyMGQ2NjgwNTc2NiJ9fX0=} HEAD
+    - NETHERITE_CHESTPLATE CHEST NETHER
+    - NETHERITE_LEGGINGS LEGS
+    - NETHERITE_BOOTS boots
+    - TRIDENT HAND
+    - SHIELD OFFHAND
+  Skills:
+    - effect:sound{s=entity.enderman.scream;v=1;p=0.2} @self ~onDeath
+    - effect:sound{s=entity.enderman.hurt;v=0.4;p=0.4} @self ~onDamaged
+    - effect:particles{p=flame;hs=1;vs=1;a=50;s=0.01;} @target  
+    - skill{s=SmashAttack} @target 0.2
+    #- setvariable{var=BossAlive;scope=GLOBAL;value=true} @self ~onSpawn
+    #- delay{d=60;} setvariable{var=BossAlive;scope=GLOBAL;value=false} @self ~onDeath
+  Drops:
+    - Elytra 1 0.4
+    - PLAYER_HEAD{name="<#cc1b00>Голова Клинкса"; skullTexture=eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Y4OTYxNzhlODkwYzE1ODdkOWMwYzI3OGMxNzU1YzNkNGRmZWM4NzM2NGJmNTlhMDAwNzMyMGQ2NjgwNTc2NiJ9fX0=} 1 1
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.3
+    PreventOtherDrops: true
+    PreventMobKillDrops: false
+    AttackSpeed: 1
+    Collidable: true
+    Despawn: false
+    HealOnReload: true
+    KnockbackResistance: 1

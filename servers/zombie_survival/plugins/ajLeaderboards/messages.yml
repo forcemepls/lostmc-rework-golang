@@ -1,0 +1,77 @@
+signs:
+    top:
+        default:
+        - '&7&m       &r #{POSITION} &7&m       '
+        - '&6{NAME}'
+        - '&e{VALUE} {VALUENAME}'
+        - '&7&m                   '
+no-player-skin:
+    default: Superman00800
+formatted:
+    k: k
+    m: m
+    t: t
+    b: b
+    q: q
+    qi: qi
+    sx: sx
+    sp: sp
+    o: o
+    n: n
+    d: d
+    ud: ud
+time:
+    w: 'н '
+    d: 'д '
+    h: 'ч '
+    m: 'м '
+    s: 'с '
+noperm: У вас нет прав для этого действия!
+commands:
+    reload:
+        success: '&aКонфиги перезагружены!'
+        fail: '&cПроизошла ошибка при перезагрузке конфига. Смотрите консоль.'
+    export:
+        fileexists: '&cФайл &f{FILE}&c уже существует!'
+        starting: '&7Загрузка всех игроков из базы. Это может занять время.'
+        fail: '&cПроизошла ошибка при экспорте. Смотрите консоль.'
+        progress: '&eПрогресс: &f{DONE}&7/&f{TOTAL}&7 досок загружено'
+        success: '&aКэш успешно экспортирован в файл &f{FILE}&a!'
+    viewer:
+        success: |
+            &aКэш загружен и доступен по ссылке &f <hover:show_text:'<yellow>Нажмите чтобы перейти&f {URL}'><click:open_url:'{URL}'><white><underlined>{URL}</click></hover>
+        uploading: '&7Загрузка..'
+    import:
+        nofile: '&cФайл &f{FILE}&c не найден!'
+        starting: '&7Загрузка кэша из &f{FILE}'
+        fail: '&cПроизошла ошибка при импорте. Смотрите консоль.'
+        insertprogress: '&eПрогресс: &f{DONE}&7/&f{TOTAL}&7 досок импортировано'
+        success: '&aКэш успешно импортирован из файла &f{FILE}&a!'
+no-data:
+    lb:
+        name: '---'
+        value: '---'
+    extra: '---'
+    rel:
+        position: '{POSITION}'
+        name: '---'
+        value: '---'
+loading:
+    text: Загрузка
+    short: -?-
+    position: ..
+    size: '...'
+updater:
+    slow-feedback: '&7Проверка обновлений и загрузка...'
+    disabled: '&cОбновления отключены! &7Включите их в конфиге.'
+    success: '&aОбновление загружено! &7Перезапустите сервер.'
+    warnings:
+        could-not-delete-old-jar: '&aОбновление загружено&e но старый файл не удалён.
+            &7Удалите старый файл перед перезапуском.'
+    errors:
+        no-update-available: '&aВы уже используете последнюю версию!'
+        while-checking: '&eПроизошла ошибка при проверке обновлений. Смотрите консоль.'
+        already-downloaded: '&aВы уже загрузили обновление! &7Перезапустите сервер.'
+        while-downloading: '&eПроизошла ошибка при загрузке обновления. Смотрите консоль.'
+        unknown: '&eПроизошла неизвестная ошибка: {ERROR}'
+        uncaught: '&cПроизошла ошибка при выполнении команды. Смотрите консоль.'

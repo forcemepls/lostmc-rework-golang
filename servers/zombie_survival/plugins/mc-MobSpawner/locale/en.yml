@@ -1,0 +1,39 @@
+messages:
+  database-error: "%prefix% &cПроблема в коммуникации с базой данных."
+  no-permission: "%prefix% &cУ Вас нет разрешения на использование данной команды."
+  only-player: "%prefix% &cТолько игроки могут использовать данную команду."
+
+  setup-mode:
+    activated: "%prefix% &aВы вошли в режим настройки!"
+    deactivated: "%prefix% &cВы вышли из режима настройки!"
+    items-actionbar:
+      visibility-activated: "%prefix% &aВидимость спавнеров активирована"
+      visibility-deactivated: "%prefix% &cВидимость спавнеров деактивирована"
+      spawner-placed: "%prefix% &aУспешное размещение %spawner% спавнера"
+      spawner-not-selected: "%prefix% &cСпавнер не выбран"
+      spawner-removed: "%prefix% &aСпавнер успешно удалён"
+      not-selected-block: "%prefix% &cУстановите спавнер в блок"
+      claimed-block: "%prefix% &cЗдесь уже есть спавнер"
+      no-spawner-there: "%prefix% &cЗдесь не размещён ни один спавнер"
+    spawn-info:
+      - "%prefix% &fИнформация о спавнере"
+      - "&f"
+      - " &6- &eТип: &f%type%"
+      - " &6- &eИмя спавнера: &f%name%"
+      - " &6- &eЛокация: &f%location%"
+      - "&f"
+      - " &6- &eТип моба: &f%mob_type%"
+      - " &6- &eМаксимальное число мобов: &f%max_mobs%"
+      - " &6- &eСкорость появления: &f%spawn_rate%"
+
+  killall-command:
+    usage: "%prefix% &fИспользование: &7/mobspawner killall <spawner_name/*>"
+    deleted-mobs: "%prefix% &aВсе мобы, принадлежащие к типу %spawner_type% спавнера, были удалены с сервера и базы данных."
+    deleted-all-mobs: "%prefix% &aВсе мобы были удалены с сервера и базы данных."
+  reload-command:
+    usage: "%prefix% &fИспользование: &7/mobspawner reload"
+    success: "%prefix% &aПлагин был успешно перезагружен."
+
+update-notify: "%prefix% &aДоступна новая версия плагина! &8(&c%current_version% &f→ &e%latest_version%&8)"
+
+version: '1'

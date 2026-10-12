@@ -1,0 +1,250 @@
+Crate:
+  # Type of crate -> CSGO/QuadCrate/QuickCrate/Roulette/CrateOnTheGo/FireCracker/Wonder/Wheel/War
+  # See CosmicCrateExample.yml to see how the Cosmic CrateType works.
+  # Spawns 4 chests and a custom structure.
+  CrateType: CSGO
+  CrateName: '&6Легендарный кейс'
+  Preview-Name: '&6Легендарный кейс'
+  StartingKeys: 0
+  RequiredKeys: 0
+  Max-Mass-Open: 10
+  InGUI: true
+  Slot: 25
+  OpeningBroadCast: true
+  BroadCast: '%prefix%&6&l%player%&r &7открывает &6&lЛегендарный кейс&6.'
+  Prize-Message:
+  - '&7Ты выиграл &c%reward% &7из &c%crate%!'
+  Item: CHEST
+  Glowing: false
+  Name: '&6&lЛегендарный кейс'
+  Lore:
+  - '&7This crate contains crazy things.'
+  - '&7You have &6%Keys% keys &7to open this crate with.'
+  - '&7&l(&e&l!&7&l) Right click to view rewards.'
+  Preview:
+    Toggle: true
+    ChestLines: 6
+    Glass:
+      Toggle: true
+      # The name of the border item.  BLACK_STAINED_GLASS_PANE
+      Name: ' '
+      Item: orange_stained_glass_pane
+  PhysicalKey:
+    Name: '&lключ от &6&lЛегендарного Кейса'
+    Lore:
+    - '&7Легендарный ключ'
+    - '&7Для легендарного сундука.'
+    Item: TRIPWIRE_HOOK
+    Glowing: true
+  Hologram:
+    Toggle: true
+    Height: 1.5
+    Message:
+    - '&6&lЛегендарный кейс'
+  Prizes:
+    '1':
+      DisplayName: §b§lИглобрюхи
+      DisplayItem: PUFFERFISH
+      DisplayAmount: 16
+      MaxRange: 100
+      Chance: 25
+      Lore:
+      - '&6&lШанс: &c&l25%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: PUFFERFISH
+        amount: 16
+    '2':
+      DisplayName: §2§lОсмиевые монеты
+      DisplayItem: RAW_IRON
+      DisplayAmount: 16
+      MaxRange: 100
+      Chance: 25
+      Lore:
+      - '&6&lШанс: &c&l25%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '3':
+      DisplayName: §2§lОсмиевые монеты
+      DisplayItem: RAW_IRON
+      DisplayAmount: 32
+      MaxRange: 100
+      Chance: 25
+      Lore:
+      - '&6&lШанс: &c&l25%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 32
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '4':
+      DisplayName: §e§lЗолотая монета
+      DisplayItem: RAW_GOLD
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 22
+      Lore:
+      - '&6&lШанс: &c&l22%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '5':
+      DisplayName: §e§lТотем бессмертия
+      DisplayItem: TOTEM_OF_UNDYING
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 20
+      Lore:
+      - '&6&lШанс: &c&l20%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: TOTEM_OF_UNDYING
+    '6':
+      DisplayName: §e§lЗолотая монета
+      DisplayItem: RAW_GOLD
+      DisplayAmount: 5
+      MaxRange: 100
+      Chance: 20
+      Lore:
+      - '&6&lШанс: &c&l20%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_GOLD
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Золотая монета","italic":false,"color":"yellow","bold":true}]'
+    '7':
+      DisplayItem: ENCHANTED_GOLDEN_APPLE
+      DisplayAmount: 2
+      MaxRange: 100
+      Chance: 20
+      Lore:
+      - '&6&lШанс: &c&l20%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_GOLDEN_APPLE
+        amount: 2
+    '8':
+      DisplayItem: NETHERITE_SWORD
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 20
+      Lore:
+      - '&6&lШанс: &c&l20%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: NETHERITE_SWORD
+    '9':
+      DisplayItem: ELYTRA
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 20
+      Lore:
+      - '&6&lШанс: &c&l20%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ELYTRA
+    '10':
+      DisplayName: §b§lАлмазная монета
+      DisplayItem: LAPIS_LAZULI
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 15
+      Lore:
+      - '&6&lШанс: &c&l15%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LAPIS_LAZULI
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Алмазная монета","italic":false,"color":"aqua","bold":true}]'
+    '11':
+      DisplayName: §4§lТотальная неудача!
+      DisplayEnchantments:
+      - knockback:1
+      - sharpness:4
+      DisplayItem: STICK
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 1
+      Lore:
+      - '&6&lШанс: &c&l1%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: STICK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Бита","italic":false,"color":"dark_red","bold":true}]'
+          enchants:
+            KNOCKBACK: 1
+            DAMAGE_ALL: 4
+          repair-cost: 3
+    '12':
+      DisplayName: §b§lТотальная удача!
+      DisplayItem: LAPIS_LAZULI
+      DisplayAmount: 5
+      MaxRange: 100
+      Chance: 3
+      Lore:
+      - '&6&lШанс: &c&l3%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LAPIS_LAZULI
+        amount: 5
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Алмазная монета","italic":false,"color":"aqua","bold":true}]'

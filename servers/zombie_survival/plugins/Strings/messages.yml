@@ -1,0 +1,371 @@
+# Strings - Messages.yml
+# Bukkit chat colors may be used
+
+# Plugin prefix:
+prefix: '&8[&3Чат&8] &f'
+
+# Sent when a player has no permission:
+no-perms: '&fУ вас недостаточно прав!'
+
+# Message sent when a player clears their own chat:
+chat-cleared: '&fЧат был очищен.'
+
+# Message sent when a player clears all players' chats:
+chat-cleared-all: '&fВсе чаты игроков очищены.'
+
+# Too many arguments in command message:
+too-many-args: '&fСлишком много аргументов!'
+
+# Insufficient arguments message:
+insufficient-args: '&fНедостаточно аргументов!'
+
+# Player on cool-down message:
+# Available placeholders:
+# - {cooldown_length} (cooldown length from config.yml)
+cool-down: '&fВы можете отправлять сообщение каждые {cooldown_length} сек.'
+
+# Messaging
+# This section includes messages for the /msg, /r and /socialspy commands
+
+# Unknown player message:
+unknown-player: '&fНеизвестный игрок!'
+
+# Player offline message:
+player-offline: '&fЭтот игрок не в сети!'
+
+# No one to reply to message:
+no-reply: '&fВам некому ответить!'
+
+# Player can't message them self
+self-message: '&fВы не можете отправить сообщение самому себе!'
+
+# Social Spy enabled:
+social-spy-on: '&fШпионаж &aвключён&f!'
+
+# Social Spy disabled:
+social-spy-off: '&fШпионаж &cвыключен&f!'
+
+# Channels Messages
+# All messages under this section will check for placeholders {player} and {channel}
+# however, for some messages the values of either of these placeholders may be null.
+
+# Invalid use of channels command:
+invalid-use-channel: '&fНеверное использование команды!'
+
+# Channel active:
+# Placeholder: {channel}
+channel-active: '&fКанал &7{channel} &fустановлен как активный.'
+
+# Already active:
+# Placeholder: {channel}
+already-active: '&fКанал &7{channel} &fуже активен.'
+
+# Already active for another player:
+# Placeholders: {channel}, {player}
+already-active-other: '&fКанал &7{channel} &fуже активен у игрока &7{player}&f.'
+
+# Channel joined:
+# Placeholder: {channel}
+channel-joined: '&fВы присоединись к каналу &7{channel}&f.'
+
+# Other player joined channel message:
+# Placeholders: {player}, {channel}
+other-user-joined-channel: '&7{player} &fприсоединился к каналу &7{channel}&f.'
+
+# Channel left:
+# Placeholder: {channel}
+left-channel: '&fВы покинули канал &7{channel}&f.'
+
+# Other player left channel:
+# Placeholders {player}, {channel}
+other-user-left-channel: '&7{player} &fпокинул канал &7{channel}&f.'
+
+# Invalid player:
+# Placeholder {player} will be replaced with the offending player name
+invalid-player: '&fИгрок &7{player}&f &fне найден!'
+
+# Channel does not exist:
+# Placeholder {channel} will be replaced with the offending channel name
+channel-does-not-exist: '&fКанал &7{channel} &fне существует!'
+
+# No perms to join channel:
+# Placeholder: {channel}
+no-perms-channel: '&fУ вас нет прав для использования канала &7{channel}&f.'
+
+# Sent when a Player tries to broadcast to a Channel without permission.
+# Placeholder: {channel}
+no-perms-channel-broadcast: '&fУ вас нет прав для вещания в канал &7{channel}&f.'
+
+# Other player doesn't have perms to join channel:
+# Placeholders: {player}, {channel}
+other-player-no-perms: '&fУ игрока &7{player} &fнет прав для входа в канал &7{channel}&f!'
+
+# Other player's active channel set:
+# Placeholders: {player}, {channel}
+other-player-channel-active: '&7{player}&f''s active channel set to &7{channel}&f.'
+
+# Other player not a member of channel:
+# Placeholder: {channel}
+not-channel-member: '&fВы не участник канала &7{channel}&f.'
+
+# Not a member of channel:
+# Placeholders: {player}, {channel}
+not-channel-member-other: '&7{player} &fне является участником канала &7{channel}&f.'
+
+# Already member of a channel:
+# Placeholder: {channel} - channel name
+already-member: '&fВы уже участник канала &7{channel}&f.'
+
+# Already member of a channel:
+# Placeholders: {channel}, {player}
+already-member-other: '&7{player} &fуже является участником канала &7{channel}&f.'
+
+# /channel help message:
+channel-help:
+- '&8[&3Strings&8] &7| Помощь'
+- '&7Использование: /channel'
+- '&f/channel <канал> &7- Установить активный канал'
+- '&f/channel join <канал> &7- Войти в канал'
+- '&f/channel leave <канал> &7- Покинуть канал'
+- '&f/channel monitor <канал> &7- Следить за каналом'
+- '&f/channel unmonitor <канал> &7- Прекратить следить за каналом'
+- '&7* Добавьте имя игрока в конце, чтобы применить к другому игроку'
+
+# Message that says that you can't leave the default channel
+cant-leave-global: '&fВы не можете покинуть канал по умолчанию!'
+
+# Message to tell players that they can't use the /channel command with protected channels.
+# Protected channels include special channels like social spy, which have their own commands to access.
+# As they don't function like typical channels, these channels are accessed in different ways.
+protected-channel: '&fВы не можете использовать эту команду с защищёнными каналами.'
+
+
+# Chat Filter Messages:
+
+# Links aren't allowed message:
+links-prohibited: '&fСсылки запрещены!'
+
+# Banned word
+banned-word: '&fВаше сообщение содержало запрещённое слово.'
+
+# No repetition spam
+no-repetition: '&fВы не можете отправлять одно и то же сообщение дважды подряд.'
+
+# Help OP Messages
+
+
+# Help OP disabled
+helpop-disabled: '&fHelp OP is disabled.'
+
+# Joined Help OP channel
+helpop-on: '&fNow receiving messages from the Help OP channel.'
+
+# Message that explains that Help OP cannot be a player's active channel.
+helpop-active-prohibited: '&fHelpOP cannot be your active channel.'
+
+# Help OP message sent:
+helpop-sent: '&fYour Help OP message has been sent.'
+
+# Message if player attempts to use /channel command with helpop
+helpop-not-channel: '&fThat command cant be used with HelpOP.'
+
+
+# ChatColor messages
+
+# Sent when the server tries to execute the /chatcolor command with no player specified
+server-must-specify-player: '&fПри выполнении этой команды с консоли нужно указать
+  игрока!'
+
+# Unknown style or color
+unknown-style-color: '&fНеизвестный стиль или цвет.'
+
+# Only one color allowed for chatcolor:
+one-color: '&fВы не можете использовать несколько цветов в чате!'
+
+# Sent when player's own chat color is set.
+# Placeholders:
+# {color}
+# {player}
+chatcolor-set: '&fВаш цвет чата установлен на {color}&f.'
+
+# Sent when other player's chat color is set.
+# Placeholders:
+# {color}
+# {player}
+chatcolor-set-other: '&&fЦвет чата игрока {player} установлен на {color}&f.'
+
+# Sent when player attempts to set chat color with unknown color:
+unknown-color: '&fНеизвестный цвет чата!'
+
+# Channel disabled:
+# This message is sent to players when they attempt to send a message in a channel that is disabled.
+channel-disabled: '&fКанал, в который вы пытаетесь написать, отключён! Обратитесь
+  к администрации.'
+
+# The help message displayed when using /strings help:
+strings-help:
+- '&8+-----[&3Чат&8]-----+'
+- '&7Команды:'
+- '&f - /strings'
+- '&f - /socialspy'
+- '&f - /reply'
+- '&f - /helpop'
+- '&f - /msg'
+- '&f - /clearchat'
+- '&f - /chatcolor'
+- '&f - /channel'
+- '&f - /broadcast'
+
+# Invalid args:
+invalid-args: '&fНеверные аргументы.'
+
+# Mentions enabled:
+mentions-enabled: '&fУпоминания включены. Теперь игроки могут отмечать вас.'
+
+# Mentions disabled:
+mentions-disabled: '&fУпоминания отключены. Теперь вас нельзя отметить.'
+
+# Monitor Permissions
+
+# No perms to monitor channel
+# Available placeholders:
+# {channel} - channel name
+no-perm-monitor: '&fУ вас нет прав для мониторинга канала &7{channel}&f!'
+
+# Message sent when a player attempts to monitor a Channel they or their target is already monitoring.
+# Available placeholders:
+# {channel} - channel name
+already-monitoring: '&fКанал &7{channel} &fуже мониторится.'
+
+# Monitoring channel message
+# Available placeholders:
+# {channel} - channel name
+monitor-success: '&fВы начали мониторинг канала &7{channel}&f.'
+
+# Other player monitoring channel message
+# Available placeholders:
+# {channel} - channel name
+# {player} - player name
+monitor-success-other: '&fИгрок &7{player} &fначал мониторить канал &7{channel}&f.'
+
+# Channel un-monitorable message
+# Available placeholders:
+# {channel} - channel name
+not-monitorable: '&fКанал &7{channel} &fнельзя мониторить.'
+
+# Sent when the /channel unmonitor command is used with a Channel the sender is not monitoring.
+# Available placeholders:
+# {channel} - channel name
+not-monitoring: '&fВы не мониторите канал &7{channel}&f.'
+
+# Sent when the /channel unmonitor command is used with a channel the target is not monitoring.
+# Available placeholders:
+# {channel} - channel name
+# {player} - the target
+not-monitoring-other: '&fИгрок &7{player} &fне мониторит канал &7{channel}&f.'
+
+# Sent when the /channel unmonitor command is used successfully.
+# Available placeholders:
+# {channel} - channel name
+un-monitored: '&fМониторинг канала &7{channel} &fотключён.'
+
+# Sent when the /channel unmonitor command is used successfully on another player.
+# Available placeholders:
+# {channel} - channel name
+# {player} - the target
+un-monitored-other: '&fИгроку &7{player} &fотключён мониторинг канала &7{channel}&f.'
+
+# Sent when the /channel broadcast command has been used successfully.
+# Available placeholders:
+# {channel} - channel name
+broadcast-sent: '&fСообщение отправлено в канал &7{channel}&f.'
+
+# Message sent when a player tries to send a message in a LocalChannel that they aren't in the scope of.
+# Note: the legacy variants of LocalChannel will NOT use this message.
+ineligible-sender: '&fВы не находитесь в зоне действия канала &7{channel}&f, сообщение
+  перенаправлено.'
+
+# Message sent when usage of a command is not supported with the channel "default".
+default-restricted: '&fВы не можете использовать эту команду с каналом &7default&f.'
+
+# Sent when a player attempts to use a command on another player without permission.
+no-perms-other: '&fУ вас нет прав использовать эту команду на других игроках.'
+
+# Sent when a player tries to run a command, defining themselves as the target.
+use-on-other: '&fВы не можете использовать эту команду на себе.'
+
+# Sent when the /ignore command is used on a player
+# Available placeholders:
+# {target} - the player that has been ignored
+player-ignored: '&fИгрок &7{target} &fдобавлен в игнор.'
+
+# Sent when the /ignore command is used with two args
+# (meaning the command is used to have a player ignore another player)
+# Available placeholders:
+# {player} - the player that is now ignoring the other player
+# {target} - the player that is now being ignored
+ignored-other: '&7{player} &fтеперь игнорирует &7{ignored}&f.'
+
+# Sent when the /unignore command is used on a player
+# Available placeholders:
+# {target} - the player that had been ignored
+player-unignored: '&fИгрок &7{target} &fубран из игнора.'
+
+# Sent when the /unignore command is used with two args
+# (meaning the command is used to have a player ignore another player)
+# Available placeholders:
+# {player} - the player that was ignoring the other player
+# {target} - the player that was being ignored
+player-unignored-other: '&7{player} &fбольше не игнорирует &7{ignored}&f.'
+
+
+# Sent when /ignore is used on a player that cannot be ignored.
+# Available placeholders:
+# {player} - the player that cannot be ignored
+not-ignorable: '&cИгрок &7{player} &cне может быть проигнорирован.'
+
+# Sent when a players attempt to use /ignore on themselves
+cant-ignore-self: '&fВы не можете игнорировать самого себя!'
+
+# Sent when a player attempts to set another player as ignoring themself
+cant-ignore-self-other: '&fИгроки не могут игнорировать самих себя!'
+
+# Sent when a player attempts to ignore a player they're already ignoring
+already-ignored: '&7{player} &fуже в игноре!'
+
+# Sent when a player attempts to un-ignore a player that's not being ignored
+not-ignored: '&7{player} &fне в игноре.'
+
+# Sent when a player tries to mute a Channel that's already muted.
+already-muted: '&fКанал &7{channel} &fуже замьючен.'
+
+# Sent when a player tries to mute a Channel for another player but the player already has the channel muted.
+already-muted-other: '&7{player} &fуже замьютил канал &7{channel}&f.'
+
+# Sent when a player has a Channel muted
+mute-success: '&fКанал &7{channel} &fзамьючен.'
+
+# Sent when a player mutes a Channel for another player.
+mute-success-other: '&fКанал &7{channel} &fзамьючен для игрока &7{player}&f.'
+
+# Sent when a player tries to unmute a Channel that isn't muted
+not-muted: '&fКанал &7{channel} &fуже не в муте.'
+
+# Sent when a player tries to unmute a Channel for another player but the player already has the channel not muted.
+not-muted-other: '&7{player} &fуже не имеет мьюта канала &7{channel}&f.'
+
+# Sent when a player has a Channel unmuted
+unmute-success: '&fКанал &7{channel} &fразмьючен.'
+
+# Sent when a player unmutes a Channel for another player.
+unmute-success-other: '&fКанал &7{channel} &fразмьючен для игрока &7{player}&f.'
+
+# The header when /channel list is ran
+channel-list-header: '&8&m-----&r &8[&3Strings&8] &7| &fКаналы &8&m-----&r'
+
+# Channel listing entry (one line)
+# Placeholder: {channel} - the Channel
+channel-entry: '&7• {channel}'
+
+# Sent when no Channels are available:
+no-channels-available: '&cНет доступных каналов.'

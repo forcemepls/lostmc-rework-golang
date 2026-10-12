@@ -1,0 +1,186 @@
+Crate:
+  CrateType: CSGO
+  CrateName: '&dЭлитный кейс'
+  Preview-Name: '&dЭлитный кейс'
+  StartingKeys: 0
+  RequiredKeys: 0
+  Prize-Message:
+  - '&7Ты выиграл &c%reward% &7из &c%crate%!'
+  Max-Mass-Open: 10
+  InGUI: true
+  Slot: 23
+  OpeningBroadCast: false
+  BroadCast: '%prefix%&6&l%player%&r &7открывает &d&lЭлитный кейс&d.'
+  Item: SHULKER_BOX
+  Glowing: false
+  Name: '&d&lЭлитный кейс'
+  Lore:
+  - '&7This crate contains strange objects,'
+  - '&7from somewhere beyond this planet.'
+  - '&7You have &6%Keys% keys &7to open this crate with.'
+  - '&7&l(&e&l!&7&l) Right click to view rewards.'
+  Preview:
+    Toggle: true
+    ChestLines: 6
+    Glass:
+      Toggle: true
+      # The name of the border item.
+      Name: ' '
+      Item: PURPLE_STAINED_GLASS_PANE
+  Crate-Type-Settings:
+    Total-Prize-Amount: 4
+    Mystery-Crate:
+      Item: CHEST
+      Name: '&f&l???'
+      Lore:
+      - '&7You may choose 4 crates.'
+    Picked-Crate:
+      Item: GLASS_PANE
+      Name: '&f&l???'
+      Lore:
+      - '&7You have chosen #%slot%.'
+  PhysicalKey:
+    Name: '&lключ от &d&lЭлитного Кейса'
+    Lore:
+    - '&7Элитный ключ'
+    - '&7Для элитного кейса.'
+    Item: TRIPWIRE_HOOK
+    Glowing: true
+  Hologram:
+    Toggle: true
+    Height: 1.5
+    Message:
+    - '&d&lЭлитный кейс'
+  # Tiers are available in Cosmic crates only
+  # The tiers in the Crate
+  Prizes:
+    '1':
+      DisplayName: '&b&lПаучий глаз'
+      DisplayItem: SPIDER_EYE
+      DisplayAmount: 16
+      MaxRange: 100
+      Chance: 25
+      Lore:
+      - '&6&lШанс: &c&l25%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: SPIDER_EYE
+        amount: 16
+    '2':
+      DisplayName: §2§lСеребряные монета
+      DisplayItem: QUARTZ
+      DisplayAmount: 16
+      MaxRange: 100
+      Chance: 20
+      Lore:
+      - '&6&lШанс: &c&l20%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: QUARTZ
+        amount: 16
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Серебряная монета","italic":false,"color":"dark_green","bold":true}]'
+    '3':
+      DisplayName: §lЗолотые морковки
+      DisplayItem: GOLDEN_CARROT
+      DisplayAmount: 8
+      MaxRange: 100
+      Chance: 20
+      Lore:
+      - '&6&lШанс: &c&l20%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: GOLDEN_CARROT
+        amount: 8
+    '4':
+      DisplayName: §lСтрелы
+      DisplayItem: ARROW
+      DisplayAmount: 64
+      MaxRange: 100
+      Chance: 20
+      Lore:
+      - '&6&lШанс: &c&l20%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ARROW
+        amount: 64
+    '5':
+      DisplayName: §2§lОсмиевые монеты
+      DisplayItem: RAW_IRON
+      DisplayAmount: 4
+      MaxRange: 100
+      Chance: 18
+      Lore:
+      - '&6&lШанс: &c&l18%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: RAW_IRON
+        amount: 4
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Осмиевая монета","italic":false,"color":"dark_green","bold":true}]'
+    '6':
+      DisplayName: §lЗолотое яблоко
+      DisplayItem: GOLDEN_APPLE
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 18
+      Lore:
+      - '&6&lШанс: &c&l18%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: GOLDEN_APPLE
+    '7':
+      DisplayName: §lЗачарованное золотое яблоко
+      DisplayItem: ENCHANTED_GOLDEN_APPLE
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 15
+      Lore:
+      - '&6&lШанс: &c&l15%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: ENCHANTED_GOLDEN_APPLE
+    '8':
+      DisplayName: §b§lАлмазная монета
+      DisplayItem: LAPIS_LAZULI
+      DisplayAmount: 1
+      MaxRange: 100
+      Chance: 3
+      Lore:
+      - '&6&lШанс: &c&l3%'
+      Messages:
+      - '&7Вы выиграли &r%reward%!'
+      Editor-Items:
+      - ==: org.bukkit.inventory.ItemStack
+        v: 3465
+        type: LAPIS_LAZULI
+        amount: 1
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: '["",{"text":"Алмазная монета","italic":false,"color":"aqua","bold":true}]'

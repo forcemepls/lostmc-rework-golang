@@ -1,0 +1,118 @@
+# Death Message Options
+# Should death messages be enabled?
+# https://minecraft.wiki/w/Death_messages
+enable: true
+# Should custom death messages be used?
+custom: true
+
+# All death messages.
+# All categories have these placeholders (some may have more):
+# - {player} - the username of the dead player.
+# - {display-name} - the display name of the dead player.
+
+# {!}
+# If a category has an "-escaping" option, two additional placeholders are available:
+# {fighter} - the name of the player/entity the dead player was fighting
+# {fighter-display-name} - the display name of the player that was being fought, or the mob name if it was a mob.
+
+messages:
+  # Sent when /kill is used on a player
+  command: []
+  
+  # Sent when a player is killed by the world border.
+  world-border: []
+  world-border-escaping: []
+  
+  # Sent when a player is killed by a block (like cactus)
+  # Additional placeholder: {block} - the block that killed the player.
+  contact: []
+  
+  # Sent when a player is killed by an entity (can be a player or a mob)
+  # Additional placeholders:
+  # - {killer} (the killer of the player)
+  # - {killer-display-name} (the display name of the killer if it's a player.)
+  attack:
+  - '&c{player} &7был убит игроком &c{killer}'
+  
+  # Sent when a player is killed by a projectile (like an arrow)
+  # Additional placeholders:
+  # - {killer} (the killer of the player)
+  # - {killer-display-name} (the display name of the killer if it's a player.)
+  projectile: []
+  
+  # Sent when a player suffocates
+  suffocation: []
+  suffocation-escaping: []
+  
+  # Sent when a player burns to death
+  fire: []
+  fire-escaping: []
+  
+  # Sent when a player dies due to lava
+  lava: []
+  lava-escaping: []
+  
+  # Sent when a player drowns
+  drowning: []
+  drowning-escaping: []
+  
+  # Sent when a player is killed by an explosion (can be an entity or a block)
+  # Additional placeholder: {killer} - the block or entity that exploded
+  explosion: []
+  
+  # Sent when a player falls into the void
+  void: []
+  void-escaping: []
+  
+  # Sent when a player is killed by lightning
+  lightning: []
+  lightning-other: []
+  
+  # Sent when a player commits suicide (not vanilla, requires plugin)
+  suicide: []
+  
+  # Sent when a player starves to death
+  starvation: []
+  starvation-escaping: []
+  
+  # Sent when a player is poisoned to death
+  poison: []
+  
+  # Sent when a player is killed by magic
+  # (Evoker fangs, guardian, etc.)
+  magic: []
+  magic-escaping: []
+  
+  # Sent when a player is killed by wither effect
+  wither: []
+  wither-escaping: []
+  
+  # Sent when a player is killed by a falling block
+  falling-block: []
+  
+  # Sent when a player falls from a high place
+  fall: []
+  
+  # Sent when a player is killed by thorns
+  # Additional placeholders:
+  # - {killer} (the killer of the player)
+  # - {killer-display-name} (the display name of the killer if it's a player.)
+  thorns: []
+  
+  # Sent when a player is killed by dragon breath
+  dragon-breath: []
+  
+  # Sent when a player is killed because of flying into a wall
+  fly-into-wall: []
+  fly-into-wall-escaping: []
+  
+  # Sent when a player is killed by walking on magma blocks
+  hot-floor: []
+  hot-floor-escaping: []
+  
+  # Sent when a player freezes to death
+  freeze: []
+  
+  # Sent when a player dies do to a warden shriek
+  sonic-boom: []
+  sonic-boom-escaping: []

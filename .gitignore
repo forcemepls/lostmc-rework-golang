@@ -1,0 +1,70 @@
+# --- Секреты ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- IDE / ОС ---
+.idea/
+*.iml
+.vscode/
+Thumbs.db
+*.lnk
+
+# --- Сборка ---
+target/
+build/
+out/
+.gradle/
+
+# --- Серверы: рантайм и бинарники ---
+servers/**/world/
+servers/**/world_*/
+servers/**/libraries/
+servers/**/versions/
+servers/**/cache/
+servers/**/logs/
+servers/**/crash-reports/
+servers/**/debug/
+servers/**/*.jar
+servers/**/*.log
+servers/**/*.log.gz
+servers/**/*.mca
+servers/**/*.dat
+servers/**/*.docx
+servers/**/.console_history
+servers/**/usercache.json
+servers/**/whitelist.json
+servers/**/ops.json
+servers/**/banned-*.json
+servers/**/version_history.json
+
+# --- Плагины: базы, кэши, служебное ---
+servers/**/plugins/**/*.db
+servers/**/plugins/**/*.backup
+servers/**/plugins/**/libs/
+servers/**/plugins/**/logs/
+servers/**/plugins/**/backups/
+servers/**/plugins/**/tmp/
+servers/**/plugins/**/cache/
+servers/**/plugins/**/*.old.*
+servers/**/plugins/**/config_backup.yml
+servers/**/plugins/update/
+servers/**/plugins/LuckPerms/translations/
+servers/**/plugins/SkinsRestorer/locales/repository/
+servers/**/plugins/LibertyBans/internal/
+servers/**/plugins/FastAsyncWorldEdit/history/
+servers/**/plugins/FastAsyncWorldEdit/clipboard/
+servers/**/plugins/FastAsyncWorldEdit/sessions/
+servers/**/plugins/BetterHeads/heads.yml
+
+# --- Плагины: данные игроков ---
+servers/**/plugins/PlayerKits2/players/
+servers/**/plugins/SkinsRestorer/players/
+servers/**/plugins/SkinsRestorer/cooldowns/
+servers/**/plugins/EnderContainers/data/
+servers/**/plugins/Skript/variables.csv
+servers/**/plugins/TAB/users.yml
+servers/**/plugins/Strings/users.yml
+servers/**/plugins/DeluxeHub/data.yml
